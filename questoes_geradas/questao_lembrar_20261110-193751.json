@@ -1,0 +1,55 @@
+{
+  "ok": true,
+  "questao": {
+    "question_design_thought": "A questão avalia 'Lembrar' porque exige que o aluno identifique diretamente a sequência de passos (caminho) fornecida no enunciado, sem necessidade de inferência ou análise complexa. A estrutura do problema é simples e direta.",
+    "contexto": "Em uma cozinha comunitária, os voluntários estão preparando um bolo. Para isso, eles seguem as seguintes etapas:\n1. Misturar os ingredientes secos.\n2. Adicionar o leite.\n3. Bater a massa por 5 minutos.\n4. Assar o bolo em forno pré-aquecido a 180°C.\n5. Decorar com granulado.",
+    "pergunta": "Qual a ordem correta das etapas para preparar o bolo?",
+    "alternativas": {
+      "A": "3, 1, 2, 4, 5",
+      "B": "1, 2, 3, 4, 5",
+      "C": "5, 4, 3, 2, 1",
+      "D": "2, 3, 1, 4, 5",
+      "E": "4, 5, 1, 2, 3"
+    },
+    "gabarito": "B",
+    "justificativa_tecnica": "A ordem correta das etapas, conforme o enunciado, é:\n1. Misturar os ingredientes secos (etapa 1).\n2. Adicionar o leite (etapa 2).\n3. Bater a massa por 5 minutos (etapa 3).\n4. Assar o bolo em forno pré-aquecido a 180°C (etapa 4).\n5. Decorar com granulado (etapa 5).\n\nResposta: B."
+  },
+  "objetivos": {
+    "conceito": "Grafos e caminhos",
+    "qualidade_central": "Pensamento computacional",
+    "habilidade_central": "reconhecer, diretamente no enunciado, uma rota válida através das conexões entre os elementos",
+    "nivel_bloom": "lembrar",
+    "contexto": "uma cozinha comunitária preparando receitas em etapas"
+  },
+  "validacao": {
+    "erros": [],
+    "avisos": []
+  },
+  "meta": {
+    "modelo": "google/gemma-3-4b",
+    "temperatura": 0.7,
+    "max_tokens": 4096,
+    "versao_prompt": "agosto-2025-v1",
+    "n_exemplos_fewshot": 5,
+    "tentativas": [
+      {
+        "tentativa": 1,
+        "erros": [],
+        "avisos": []
+      }
+    ],
+    "segundos": 7.1,
+    "gerado_em": "2026-11-10T19:37:51",
+    "finish_reason": "stop",
+    "esquema_json_usado": true,
+    "uso_tokens": {
+      "prompt_tokens": 3895,
+      "completion_tokens": 415,
+      "total_tokens": 4310,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "id_sessao": "p-748025"
+  }
+}

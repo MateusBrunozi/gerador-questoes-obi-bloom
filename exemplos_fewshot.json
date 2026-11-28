@@ -1,0 +1,612 @@
+{
+  "lembrar": [
+    {
+      "origem": "obi",
+      "questao": {
+        "question_design_thought": "A questão avalia 'Lembrar' porque exige que o aluno reconheça quais cores têm restrições explícitas e identifique a única que não possui nenhuma restrição — basta verificar cada cor contra as regras dadas. Não há dedução complexa, apenas reconhecimento e verificação direta.",
+        "contexto": "Uma escola ocupa um prédio com seis andares, numerados de 1 a 6 (1 é o andar mais baixo, 6 o mais alto). Os alunos e professores decidiram em conjunto que cada andar será pintado com uma cor diferente, entre amarelo, branco, rosa, azul, laranja e verde. Ficou também decidido que as seguintes condições devem ser obedecidas: • Branco deve ser usado para pintar ou o andar 3 ou o andar 4. • O andar pintado de laranja é mais baixo do que o andar pintado de rosa. • O andar pintado de azul é mais baixo do que o andar pintado de laranja, mas mais alto do que o andar pintado de amarelo.",
+        "pergunta": "Qual das seguintes cores pode ser usada para pintar qualquer um dos seis andares?",
+        "alternativas": {
+          "A": "amarelo",
+          "B": "rosa",
+          "C": "azul",
+          "D": "laranja",
+          "E": "verde"
+        },
+        "gabarito": "E",
+        "justificativa_tecnica": "Analisando cada cor:\n- Amarelo: restrito (abaixo de azul). Não pode estar em qualquer andar.\n- Rosa: restrito (acima de laranja). Não pode ser o andar 1.\n- Azul: restrito (abaixo de laranja, acima de amarelo). Posição intermediária.\n- Laranja: restrito (abaixo de rosa, acima de azul). Posição intermediária.\n- Branco: restrito ao andar 3 ou 4.\n- Verde: nenhuma restrição mencionada. Pode ser qualquer andar.\n\nResposta: E (verde)."
+      },
+      "objetivos": {
+        "conceito": "Restrições simultâneas",
+        "qualidade_central": "Análise sistemática de casos",
+        "habilidade_central": "reconhecer quais elementos possuem restrições explícitas e identificar o único que não possui nenhuma",
+        "nivel_bloom": "lembrar",
+        "contexto": "a pintura colorida dos seis andares de um prédio escolar"
+      }
+    },
+    {
+      "origem": "obi",
+      "questao": {
+        "question_design_thought": "A questão avalia 'Lembrar' porque exige apenas que o aluno reconheça a correspondência entre as letras codificadas e os nomes dados, identificando qual nome se encaixa. É uma verificação direta sem necessidade de análise ou dedução complexa.",
+        "contexto": "Uma equipe de meninas está participando de uma gincana preparada pelos professores da escola. Depois de muitas peripécias, elas finalmente encontraram o cofre escondido que contém a última tarefa a ser resolvida. Mas o cofre está protegido com um cadeado digital que é aberto somente se uma senha de quatro letras for digitada. Junto ao cofre elas encontraram também um pedaço de papel com as letras Xkzk. Inicialmente elas pensaram que essa era a senha, mas o cofre não abriu. No entanto, elas tinham certeza de que as quatro letras encontradas eram a chave para o enigma. Depois de pensar um pouco elas perceberam que os nomes das cinco meninas da equipe tinham exatamente quatro letras. Seria essa a ligação com as letras encontradas? Não demorou muito para elas abrirem o cofre, pois a senha era mesmo o nome de uma das meninas.",
+        "pergunta": "Qual era a senha do cofre?",
+        "alternativas": {
+          "A": "Anna",
+          "B": "Lisa",
+          "C": "Nina",
+          "D": "Iris",
+          "E": "Nara"
+        },
+        "gabarito": "E",
+        "justificativa_tecnica": "A codificação Xkzk tem um padrão: a 1ª e 3ª letras são diferentes, a 2ª e 4ª letras são iguais (k). Verificando os nomes:\n- Anna: A,n,n,a → 2ª e 4ª diferentes (n≠a)\n- Lisa: L,i,s,a → 2ª e 4ª diferentes (i≠a)\n- Nina: N,i,n,a → 2ª e 4ª diferentes (i≠a)\n- Iris: I,r,i,s → 2ª e 4ª diferentes (r≠s)\n- Nara: N,a,r,a → 2ª e 4ª iguais (a=a) ✓\n\nResposta: E (Nara)."
+      },
+      "objetivos": {
+        "conceito": "Codificação e representação de símbolos",
+        "qualidade_central": "Raciocínio lógico",
+        "habilidade_central": "reconhecer a correspondência entre símbolos codificados e os nomes que eles representam",
+        "nivel_bloom": "lembrar",
+        "contexto": "a senha de um cofre descoberta por um grupo de amigos"
+      }
+    },
+    {
+      "origem": "obi",
+      "questao": {
+        "question_design_thought": "A questão avalia 'Lembrar' porque exige o reconhecimento direto de uma definição (palíndromo) e a verificação de cada alternativa contra essa definição. Basta checar se o número lido ao contrário é igual ao original.",
+        "contexto": "Um palíndromo é um número inteiro positivo, sem zeros à esquerda, que é o mesmo se lido da esquerda para a direita ou da direita para a esquerda. Por exemplo, os números 11 e 65256 são palíndromos, mas os números 010 e 123 não são.",
+        "pergunta": "Qual das alternativas abaixo não é palíndromo?",
+        "alternativas": {
+          "A": "8989898",
+          "B": "527725",
+          "C": "4853854",
+          "D": "1110111",
+          "E": "9876789"
+        },
+        "gabarito": "C",
+        "justificativa_tecnica": "Verificação direta:\nA) 8989898 → invertido: 8989898 ✓\nB) 527725 → invertido: 527725 ✓\nC) 4853854 → invertido: 4583584 ✗ NÃO é palíndromo\nD) 1110111 → invertido: 1110111 ✓\nE) 9876789 → invertido: 9876789 ✓\n\nResposta: C."
+      },
+      "objetivos": {
+        "conceito": "Representação numérica e padrões",
+        "qualidade_central": "Raciocínio lógico",
+        "habilidade_central": "verificar cada alternativa contra uma definição fornecida no enunciado",
+        "nivel_bloom": "lembrar",
+        "contexto": "uma brincadeira com números capicua entre colegas de turma"
+      }
+    },
+    {
+      "origem": "obi",
+      "questao": {
+        "question_design_thought": "A questão avalia 'Lembrar' porque exige que o aluno recupere o conceito de representação binária e identifique diretamente quantas potências de 2 compõem o número, sem cálculo complexo.",
+        "contexto": "Podemos escrever todo número inteiro positivo como a soma de potências de 2 de forma única, ou seja, sem que haja repetição das potências. Essa é a base do que chamamos de representação binária de um número, utilizada internamente em computadores. Por exemplo: • 3 = 2 + 1 • 40 = 32 + 8 • 85 = 64 + 16 + 4 + 1 Lembre que as potências de 2 são: 20 = 1, 21 = 2, 22 = 4, 23 = 8, 24 = 16, 25 = 32, 26 = 64, 27 = 128, 28 = 256, 29 = 512, 210 = 1024 e assim por diante.",
+        "pergunta": "Quantas potências de 2 há na representação binária do número 255?",
+        "alternativas": {
+          "A": "1",
+          "B": "2",
+          "C": "4",
+          "D": "8",
+          "E": "16"
+        },
+        "gabarito": "D",
+        "justificativa_tecnica": "255 = 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1\n= 2⁷ + 2⁶ + 2⁵ + 2⁴ + 2³ + 2² + 2¹ + 2⁰\n\nSão 8 potências de 2. Em binário: 11111111.\n\nResposta: D (8)."
+      },
+      "objetivos": {
+        "conceito": "Representação numérica e padrões",
+        "qualidade_central": "Pensamento computacional",
+        "habilidade_central": "recuperar o conceito de representação binária e contar as potências de 2 que compõem um número",
+        "nivel_bloom": "lembrar",
+        "contexto": "um desafio de computação proposto em sala de aula"
+      }
+    },
+    {
+      "origem": "obi",
+      "questao": {
+        "question_design_thought": "A questão avalia 'Lembrar' porque basta recuperar do enunciado a ordenação dada pelas comparações e reconhecer quem está no topo. Não há dedução a construir nem caso a testar: as quatro comparações já encadeiam os cinco nomes diretamente.",
+        "contexto": "Uma empresa de refrigerantes fez uma pesquisa na internet para escolher o nome de seu novo refrigerante. Os internautas votaram em cinco nomes: Kola, Metro, Pong, Samba e Zip. Sabe-se o seguinte sobre o resultado: • Samba teve mais votos do que Pong. • Samba teve mais votos do que Kola mas menos votos do que Zip. • Metro teve menos votos do que Kola.",
+        "pergunta": "Qual foi o nome mais votado na pesquisa?",
+        "alternativas": {
+          "A": "Kola",
+          "B": "Metro",
+          "C": "Zip",
+          "D": "Samba",
+          "E": "Pong"
+        },
+        "gabarito": "C",
+        "justificativa_tecnica": "Encadeando as comparações dadas:\n- Samba > Pong\n- Zip > Samba > Kola\n- Kola > Metro\n\nLogo: Zip > Samba > Kola > Metro, e Samba > Pong.\nNenhuma comparação coloca alguém acima de Zip.\n\nResposta: C."
+      },
+      "objetivos": {
+        "conceito": "Ordenação e comparação",
+        "qualidade_central": "Raciocínio lógico",
+        "habilidade_central": "reconhecer, a partir de comparações encadeadas, qual elemento ocupa o topo da ordenação",
+        "nivel_bloom": "lembrar",
+        "contexto": "uma votação na internet para nomear um refrigerante"
+      }
+    }
+  ],
+  "compreender": [
+    {
+      "origem": "obi",
+      "questao": {
+        "question_design_thought": "A questão avalia 'Compreender' porque exige interpretar o que cada condição proíbe quando duas tarefas já estão fixadas, e então reconhecer qual par permanece possível. O aluno não precisa montar a seleção inteira: basta entender o efeito de S e Y sobre as regras.",
+        "contexto": "O Comitê de Problemas da OBI precisa selecionar cinco tarefas para a prova da modalidade Programação Nível 2, dentre oito tarefas: R, S, T, U, V, X, Y e Z. As seguintes condições devem ser obedecidas: • Se ambas R e Y são selecionadas, Z também é selecionada. • Se U é selecionada, nem X nem Y são selecionadas. • Se V é selecionada, S não é selecionada. • Entre as tarefas S, T e X, exatamente duas são selecionadas.",
+        "pergunta": "Se ambas S e Y são selecionadas, qual dos seguintes é um par em que as duas tarefas podem ser selecionadas?",
+        "alternativas": {
+          "A": "R, T",
+          "B": "R, V",
+          "C": "U, X",
+          "D": "U, Z",
+          "E": "V, Y"
+        },
+        "gabarito": "A",
+        "justificativa_tecnica": "Com S e Y já selecionadas:\n- 'Se V é selecionada, S não é' → V está fora. Elimina B e E.\n- 'Se U é selecionada, nem X nem Y são' → U está fora. Elimina C e D.\n\nResta A (R, T). Verificando: S e T selecionadas entre {S,T,X} são exatamente duas, logo X fica fora ✓. R e Y selecionadas obrigam Z ✓.\nSeleção: S, Y, R, T, Z — cinco tarefas, todas as condições satisfeitas.\n\nResposta: A."
+      },
+      "objetivos": {
+        "conceito": "Restrições simultâneas",
+        "qualidade_central": "Raciocínio lógico",
+        "habilidade_central": "interpretar o efeito de condições encadeadas quando parte da seleção já está fixada",
+        "nivel_bloom": "compreender",
+        "contexto": "a seleção de tarefas para a prova da OBI"
+      }
+    },
+    {
+      "origem": "obi",
+      "questao": {
+        "question_design_thought": "A questão avalia 'Compreender' porque exige interpretar uma notação definida no próprio enunciado — três curingas com significados diferentes — e transferir essa interpretação para um caso novo. O aluno não aplica um procedimento conhecido: ele precisa entender o que cada símbolo consome antes de testar os nomes.",
+        "contexto": "Vô João começou a usar uma rede social incentivado pelo seu neto, e agora quer saber se seus amigos são membros dessa rede social. Nessa rede social é possível fazer uma busca por nomes utilizando um formulário. Se a graﬁa correta do nome procurado não é conhecida, podemos usar caracteres especiais que facilitam a busca. Os seguintes caracteres especiais são permitidos na consulta: • ‘?’ é usado quando exatamente um caractere é desconhecido • ‘&’ é usado quando exatamente dois caracteres são desconhecidos • ‘%’ é usado quando o resto do nome é desconhecido. Por exemplo, a busca Eduard? retornaria Eduardo ou Eduarda e a busca Car& Silva retornaria nomes como Carol Silva ou Carla Silva. A busca Silv% retornaria nomes como Silvio Santos, Silvia Oliveira, Silvino Batista ou Silveira Filho.",
+        "pergunta": "Qual das alternativas abaixo é um possível resultado quando a busca é ‘Silvi? Ma&ad? de F%’?",
+        "alternativas": {
+          "A": "Silvinho Machado de Freitas",
+          "B": "Silvana Machado de Farias",
+          "C": "Silvio Malvado Filho",
+          "D": "Silvia Malvada de Farias",
+          "E": "Silvia Maldonado de Freitas"
+        },
+        "gabarito": "D",
+        "justificativa_tecnica": "O padrão 'Silvi? Ma&ad? de F%' exige:\n- 'Silvi' + exatamente 1 caractere → nome de 6 letras\n- 'Ma' + exatamente 2 + 'ad' + exatamente 1 → 7 letras\n- a palavra 'de'\n- um sobrenome começando com 'F'\n\nD: Silvia (Silvi+a) · Malvada (Ma+lv+ad+a) · de · Farias (F+...) ✓\nA: 'Silvinho' tem 8 letras, não 6 ✗\nB: 'Silvana' não começa por 'Silvi' ✗\nC: não tem a palavra 'de' ✗\nE: 'Maldonado' tem 9 letras, não 7 ✗\n\nResposta: D."
+      },
+      "objetivos": {
+        "conceito": "Casamento de padrões e busca textual",
+        "qualidade_central": "Raciocínio lógico",
+        "habilidade_central": "interpretar o significado de cada curinga de busca e verificar quais nomes podem casar com o padrão dado",
+        "nivel_bloom": "compreender",
+        "contexto": "a busca por amigos pelo nome em uma rede social"
+      }
+    },
+    {
+      "origem": "obi",
+      "questao": {
+        "question_design_thought": "A questão avalia 'Compreender' porque exige que o aluno interprete as regras da loteria e compreenda o que significa 'faltar acertar apenas um número' para dois jogadores diferentes, cruzando as informações para determinar os números sorteados.",
+        "contexto": "Os alunos da escola resolveram organizar uma loteria de final de ano. Cada aluno paga um valor de aposta e escolhe quatro números distintos entre 1 e 20. No último dia de aulas do ano são sorteados quatro números entre 1 e 20. O prêmio é dividido entre os apostadores que acertaram os quatro números sorteados. Tanto para João como para Gustavo faltou acertar apenas um número para ganhar. João escolheu os números 4, 6, 7 e 12, e Gustavo escolheu os números 6, 7, 9 e 18.",
+        "pergunta": "Quais das alternativas abaixo apresentam uma possível lista dos quatro números sorteados?",
+        "alternativas": {
+          "A": "4, 6, 8, 20",
+          "B": "6, 7, 9, 12",
+          "C": "1, 5, 11, 18",
+          "D": "1, 9, 13, 18",
+          "E": "4, 6, 9, 12"
+        },
+        "gabarito": "B",
+        "justificativa_tecnica": "João (4,6,7,12) faltou 1 → acertou 3 dos 4 sorteados.\nGustavo (6,7,9,18) faltou 1 → acertou 3 dos 4 sorteados.\n\nVerificando B (6,7,9,12):\n- João acertou 6,7,12 (3 de 4) ✓\n- Gustavo acertou 6,7,9 (3 de 4) ✓\n\nResposta: B."
+      },
+      "objetivos": {
+        "conceito": "Raciocínio lógico-dedutivo",
+        "qualidade_central": "Raciocínio lógico",
+        "habilidade_central": "interpretar as regras de premiação e cruzar as informações de dois jogadores para deduzir o sorteio",
+        "nivel_bloom": "compreender",
+        "contexto": "uma loteria organizada na festa junina da escola"
+      }
+    },
+    {
+      "origem": "obi",
+      "questao": {
+        "question_design_thought": "A questão avalia 'Compreender' porque exige que o aluno compreenda as restrições e, a partir de uma condição dada (natação na terça), interprete quais alternativas poderiam ser verdadeiras. Requer entendimento das relações lógicas entre os eventos.",
+        "contexto": "As Olimpíadas Esportivas da Escola serão realizadas em uma semana, com seis modalidades: corrida, salto em distância, salto em altura, arremesso de peso, natação, e judô. Duas modalidades ocorrerão na segunda-feira, duas na terça-feira, e duas na quarta-feira, obedecendo às seguintes restrições: • Arremesso de peso ocorre no mesmo dia que natação. • Corrida não ocorre no mesmo dia que salto em distância. • Se salto em altura ocorre na segunda-feira, corrida ocorre na terça-feira. • Se judô ocorre na quarta-feira, salto em distância ocorre na terça-feira.",
+        "pergunta": "Se natação ocorre na terça-feira, qual das seguintes alternativas poderia ser verdadeira?",
+        "alternativas": {
+          "A": "Corrida ocorre na segunda-feira.",
+          "B": "Salto em altura ocorre na segunda-feira.",
+          "C": "Arremesso de peso ocorre na segunda-feira.",
+          "D": "Salto em distância ocorre na terça-feira.",
+          "E": "Judô ocorre na quarta-feira."
+        },
+        "gabarito": "A",
+        "justificativa_tecnica": "Se natação é na terça, arremesso de peso também é na terça (mesma dia). A terça está cheia (2 modalidades).\n\nA: Corrida na segunda — possível ✓\nB: Salto em altura na segunda → corrida na terça (regra 3), mas terça já está cheia. Impossível.\nC: Arremesso na segunda — contradiz a regra 1. Impossível.\nD: Salto em distância na terça — terça já está cheia. Impossível.\nE: Judô na quarta → salto em distância na terça (regra 4), mas terça cheia. Impossível."
+      },
+      "objetivos": {
+        "conceito": "Restrições simultâneas",
+        "qualidade_central": "Raciocínio lógico",
+        "habilidade_central": "interpretar restrições de alocação e reconhecer o que poderia ser verdadeiro sob uma condição dada",
+        "nivel_bloom": "compreender",
+        "contexto": "as Olimpíadas Esportivas de uma escola, com modalidades distribuídas nos dias da semana"
+      }
+    },
+    {
+      "origem": "obi",
+      "questao": {
+        "question_design_thought": "A questão avalia 'Compreender' porque exige que o aluno interprete o procedimento descrito (soma + módulo 100) e compreenda suas implicações lógicas — em particular, que sequências diferentes podem ter o mesmo resto, mas restos diferentes garantem sequências diferentes.",
+        "contexto": "Joãozinho tem um caderno onde há escrito duas sequências de números inteiros positivos. Para cada uma das sequências ele fez a seguinte conta: somou todos os números da sequência e tirou resto da divisão por 100, ou seja, deixou apenas os últimos dois dígitos da conta. Com isso ele conseguiu um número A para a primeira sequência e um número B para a segunda.",
+        "pergunta": "Assinale a alternativa correta:",
+        "alternativas": {
+          "A": "Se A for igual a B, então as duas sequências são iguais.",
+          "B": "Se A é diferente de B, então as sequências são diferentes.",
+          "C": "Os números A e B nunca poderão ser iguais.",
+          "D": "Se as sequências forem diferentes, então A é diferente de B.",
+          "E": "Se A for igual a B, então as duas sequências são diferentes."
+        },
+        "gabarito": "B",
+        "justificativa_tecnica": "A operação módulo 100 é uma função: sequências iguais geram o mesmo resto. Pela contrapositiva, se os restos são diferentes, as sequências obrigatoriamente são diferentes.\n\nA: Falsa — sequências diferentes podem ter o mesmo resto.\nB: Correta — contrapositiva válida.\nC: Falsa — podem ser iguais por coincidência.\nD: Falsa — sequências diferentes podem ter mesmo módulo.\nE: Falsa — não há essa relação."
+      },
+      "objetivos": {
+        "conceito": "Algoritmos passo a passo",
+        "qualidade_central": "Pensamento algorítmico",
+        "habilidade_central": "interpretar um procedimento descrito em linguagem natural e compreender suas implicações lógicas",
+        "nivel_bloom": "compreender",
+        "contexto": "dois estudantes comparando cadernos de anotações numéricas"
+      }
+    }
+  ],
+  "aplicar": [
+    {
+      "origem": "obi",
+      "questao": {
+        "question_design_thought": "A questão avalia 'Aplicar' porque exige que o aluno aplique as regras especificadas (número de letras, vogais, primeira letra, consecutividade) sistematicamente a cada alternativa para determinar qual é válida. É execução de um procedimento.",
+        "contexto": "Atualmente existe um grande número de diferentes linguagens de programação: Java, Pascal, C, e muitas outras. Essas linguagens são utilizadas para programar computadores e têm regras muito estritas. Em uma determinada linguagem de programação, um comando é definido como uma sequência de cinco palavras, de tal forma que • cada palavra deve conter pelo menos cinco letras, sendo que não mais do que duas podem ser vogais (a, e, i, o, u); • uma palavra não pode iniciar com as letras c, q ou z; • considere a sequência de cinco letras formadas pela primeira letra de cada uma das cinco palavras; essas letras devem ser consecutivas na ordem alfabética (abcdefghijklmnopqrstuvwxyz).",
+        "pergunta": "Qual das seguintes alternativas é um comando válido?",
+        "alternativas": {
+          "A": "abrir brincar durar entrar faltar",
+          "B": "junto kremlim livrar missa nariz",
+          "C": "nenhum olhar perder querer roncar",
+          "D": "rosnar subir trincar urrar voar",
+          "E": "falar gravar hertz jorrar kodak"
+        },
+        "gabarito": "B",
+        "justificativa_tecnica": "Aplicando cada regra:\nA) Iniciais a,b,d,e,f → não consecutivas (falta c). Inválido.\nB) Iniciais j,k,l,m,n → consecutivas ✓, nenhuma com c/q/z ✓, ≥5 letras ✓, ≤2 vogais ✓. Válido.\nC) 'querer' começa com q. Inválido.\nD) 'voar' tem 4 letras. Inválido.\nE) Iniciais f,g,h,j,k → falta i. Inválido."
+      },
+      "objetivos": {
+        "conceito": "Condicionais",
+        "qualidade_central": "Pensamento algorítmico",
+        "habilidade_central": "aplicar sistematicamente um conjunto de regras de formação para validar cada candidato",
+        "nivel_bloom": "aplicar",
+        "contexto": "uma linguagem de programação fictícia criada por um clube de informática"
+      }
+    },
+    {
+      "origem": "obi",
+      "questao": {
+        "question_design_thought": "A questão avalia 'Aplicar' porque exige que o aluno aplique as restrições de forma sequencial — dado que J e M entram na 2ª e 3ª posições e J sai antes de M, o aluno deve seguir as regras passo a passo para determinar a ordem de saída.",
+        "contexto": "A polícia desconfia que uma casa frequentada por quatro pessoas, identificadas como Juca, Kiko, Lia e Mel, é utilizada para clonagem de telefones celulares e cartões de crédito. Montou-se então uma operação de vigilância, que obteve as seguintes informações: • a cada dia, os suspeitos entram e posteriormente saem da casa exatamente uma vez; • um suspeito nunca entra ou sai da casa com outro suspeito; • nenhum dos suspeitos sai da casa na mesma posição (primeira, segunda, terceira e quarta) em que entrou na casa; • tanto entrando como saindo do prédio, Kiko sempre precede Lia.",
+        "pergunta": "Se, num certo dia, Juca e Mel entram na casa na segunda e terceira posições, respectivamente, e Juca também sai da casa antes de Mel, a ordem em que os suspeitos saem da casa é",
+        "alternativas": {
+          "A": "Juca, Kiko, Lia, Mel",
+          "B": "Juca, Kiko, Mel, Lia",
+          "C": "Juca, Mel, Kiko, Lia",
+          "D": "Kiko, Juca, Lia, Mel",
+          "E": "Kiko, Lia, Juca, Mel"
+        },
+        "gabarito": "A",
+        "justificativa_tecnica": "Entrada: Kiko(1º), Juca(2º), Mel(3º), Lia(4º) [Kiko antes de Lia].\nRestrição: ninguém sai na posição em que entrou.\nJuca sai antes de Mel, Kiko antes de Lia.\n\nTestando A: Juca(1º≠2º)✓, Kiko(2º≠1º)✓, Lia(3º≠4º)✓, Mel(4º≠3º)✓.\nKiko antes de Lia ✓, Juca antes de Mel ✓.\nResposta: A."
+      },
+      "objetivos": {
+        "conceito": "Ordenação e classificação",
+        "qualidade_central": "Raciocínio lógico",
+        "habilidade_central": "aplicar restrições de ordem passo a passo para determinar uma sequência",
+        "nivel_bloom": "aplicar",
+        "contexto": "uma vigilância policial que observa a entrada e a saída de suspeitos de um prédio"
+      }
+    },
+    {
+      "origem": "obi",
+      "questao": {
+        "question_design_thought": "A questão avalia 'Aplicar' porque exige que o aluno aplique a restrição de peso (5kg por viagem) ao conjunto de barras (4 barras de 2kg cada = 8kg total) para calcular o mínimo de viagens necessárias.",
+        "contexto": "Um arqueólogo finalmente encontrou a submersa cidade de Atlântida. Depois de uma rápida exploração no lugar, ficou muito feliz ao encontrar várias barras de metais valiosos num dos templos. Existem quatro barras: Platina, Ouro, Prata e Bronze; e cada uma pesa 2 quilos. A sequência está ordenada da mais valiosa (Platina) para a menos valiosa (Bronze). O arqueólogo possui apenas uma bolsa para levar as barras para seu barco de pesquisas e existem algumas condições: • A bolsa suporta no máximo 5 quilos. • As barras ou são colocadas inteiras na bolsa ou não são levadas.",
+        "pergunta": "Quantas viagens são necessárias para o arqueólogo levar todas as barras ao barco?",
+        "alternativas": {
+          "A": "1.",
+          "B": "2.",
+          "C": "3.",
+          "D": "4.",
+          "E": "5."
+        },
+        "gabarito": "B",
+        "justificativa_tecnica": "Cada barra pesa 2kg. A bolsa suporta 5kg.\nEm cada viagem: máximo 2 barras (2+2=4kg ≤ 5kg).\n3 barras = 6kg > 5kg, não cabe.\n4 barras ÷ 2 por viagem = 2 viagens.\n\nResposta: B (2)."
+      },
+      "objetivos": {
+        "conceito": "Otimização simples",
+        "qualidade_central": "Pensamento computacional",
+        "habilidade_central": "aplicar uma restrição de capacidade a um conjunto de itens e calcular o número mínimo de viagens",
+        "nivel_bloom": "aplicar",
+        "contexto": "um arqueólogo transportando barras de metal até seu barco"
+      }
+    },
+    {
+      "origem": "obi",
+      "questao": {
+        "question_design_thought": "A questão avalia 'Aplicar' porque exige que o aluno aplique as restrições dadas passo a passo para determinar quais dias José trabalha quando ele trabalha exatamente três dias.",
+        "contexto": "Cinco irmãos, José, Karina, Laura, Maria e Nilo revezam-se para cuidar da quitanda da família de segunda-feira a sexta-feira. A quitanda deve ter exatamente dois irmãos trabalhando em cada dia, respeitando as seguintes condições: • cada irmão deve trabalhar pelo menos um dia; • nenhum irmão pode trabalhar três dias consecutivos; • Karina deve trabalhar na segunda-feira; • Maria deve trabalhar na quinta-feira e na sexta-feira; • José não pode trabalhar nos mesmos dias que Karina trabalhar.",
+        "pergunta": "Se José está trabalhando exatamente três dias da semana, então dois desses dias devem ser:",
+        "alternativas": {
+          "A": "segunda-feira e quarta-feira",
+          "B": "terça-feira e quarta-feira",
+          "C": "terça-feira e sexta-feira",
+          "D": "quarta-feira e sexta-feira",
+          "E": "quinta-feira e sexta-feira"
+        },
+        "gabarito": "C",
+        "justificativa_tecnica": "José não pode trabalhar nos dias de Karina (segunda). José trabalha 3 dias entre {terça, quarta, quinta, sexta}.\nNão pode trabalhar 3 consecutivos. Maria está na quinta e sexta.\n\nSe José trabalha terça, quarta, quinta → 3 consecutivos. Inválido.\nSe José trabalha terça, quinta, sexta → válido ✓\nSe José trabalha terça, quarta, sexta → válido ✓\n\nEm ambos os cenários válidos, terça e sexta aparecem. Resposta: C."
+      },
+      "objetivos": {
+        "conceito": "Restrições simultâneas",
+        "qualidade_central": "Análise sistemática de casos",
+        "habilidade_central": "aplicar as restrições dadas a um caso específico para determinar os dias obrigatórios",
+        "nivel_bloom": "aplicar",
+        "contexto": "três irmãos que se revezam no atendimento da quitanda da família"
+      }
+    },
+    {
+      "origem": "obi",
+      "questao": {
+        "question_design_thought": "A questão avalia 'Aplicar' porque exige aplicar as condições (F ou G mas não ambos, R→H, T→¬H) a um caso específico (G está no grupo) para determinar os membros possíveis.",
+        "contexto": "Será criado um grupo de quatro astronautas para tripular um ônibus espacial que orbitará ao redor da Terra. Como candidatos existem quatro físicos: F, G, H e I, e quatro matemáticos: R, S, T e U. Para a seleção são consideradas as seguintes condições: • O grupo deve ser formado por exatamente dois físicos e dois matemáticos. • F ou G deve estar presente no grupo, mas não ambos. • Se R está no grupo então H também deve estar. • Se T está no grupo então H não pode estar.",
+        "pergunta": "Se G está no grupo, quais podem ser os outros três membros?",
+        "alternativas": {
+          "A": "F, S, U.",
+          "B": "H, I, R.",
+          "C": "H, R, S.",
+          "D": "H, S, T.",
+          "E": "I, R, U."
+        },
+        "gabarito": "C",
+        "justificativa_tecnica": "G está no grupo → F não pode estar (regra 2).\nPrecisamos de mais 1 físico (H ou I) e 2 matemáticos.\n\nA: F está → viola regra 2.\nB: H,I,R → 3 físicos no total (G+H+I). Precisaria de 2 matemáticos.\nC: G+H (2 físicos), R+S (2 matemáticos), R→H ✓. Válido.\nD: H,S,T → T→¬H, mas H está. Viola regra 4.\nE: I,R,U → R→H, mas H não está. Viola regra 3.\n\nResposta: C."
+      },
+      "objetivos": {
+        "conceito": "Condicionais",
+        "qualidade_central": "Raciocínio lógico",
+        "habilidade_central": "aplicar condições do tipo se-então a um caso concreto para determinar composições possíveis",
+        "nivel_bloom": "aplicar",
+        "contexto": "a seleção da tripulação de uma missão espacial"
+      }
+    }
+  ],
+  "analisar": [
+    {
+      "origem": "obi",
+      "questao": {
+        "question_design_thought": "A questão avalia 'Analisar' porque exige decompor o problema em restrições individuais (sênior, inglês, posição de Denise) e analisar como elas se combinam para determinar todos os funcionários possíveis para trabalhar com Clara.",
+        "contexto": "O engenheiro-chefe de uma empresa de desenvolvimento de software está atribuindo funcionários a cada um dos três novos projetos, identificados como Projeto 1, Projeto 2 e Projeto 3. Exatamente dois dos funcionários seguintes devem ser atribuídos a cada um dos projetos: Alice, Bia, Clara, Denise, Eduardo e Felipe. Cada funcionário deve trabalhar em um único projeto. Alice, Bia e Clara são engenheiras sênior; os demais são engenheiros júnior. Alice, Denise e Eduardo falam inglês, os demais não falam inglês. O engenheiro-chefe deve atribuir os funcionários aos projetos de acordo com os seguintes requisitos: • pelo menos uma engenheira sênior deve trabalhar em cada projeto; • pelo menos um funcionário que fale inglês deve trabalhar em cada projeto; • Denise somente pode trabalhar no Projeto 1 ou no Projeto 2.",
+        "pergunta": "Qual das seguintes é uma lista completa e correta dos funcionários que o engenheirochefe pode escolher para trabalhar no mesmo projeto que Clara?",
+        "alternativas": {
+          "A": "Bia",
+          "B": "Denise",
+          "C": "Eduardo",
+          "D": "Bia e Felipe",
+          "E": "Denise e Eduardo"
+        },
+        "gabarito": "E",
+        "justificativa_tecnica": "Clara é sênior mas não fala inglês → precisa de alguém que fale inglês no mesmo projeto. Falantes de inglês: Alice, Denise, Eduardo.\n\n- Alice: outra sênior → sobraria um projeto sem sênior. Problemático.\n- Denise: júnior + inglês ✓ (se não for Projeto 3, válido).\n- Eduardo: júnior + inglês ✓.\n- Bia: sênior, não fala inglês → projeto sem inglês.\n- Felipe: júnior, não fala inglês → projeto sem inglês.\n\nLista completa: Denise e Eduardo. Resposta: E."
+      },
+      "objetivos": {
+        "conceito": "Restrições simultâneas",
+        "qualidade_central": "Análise sistemática de casos",
+        "habilidade_central": "decompor um conjunto de restrições e determinar todas as combinações compatíveis com um elemento fixo",
+        "nivel_bloom": "analisar",
+        "contexto": "a distribuição dos funcionários de uma empresa entre três projetos"
+      }
+    },
+    {
+      "origem": "obi",
+      "questao": {
+        "question_design_thought": "A questão avalia 'Analisar' porque exige decompor as restrições (A às 6h, D-F-G consecutivos, E após C e B) e analisar como fixar G às 9h propaga efeitos em cadeia sobre os demais ônibus.",
+        "contexto": "A escola está preparando uma excursão, e os pais também estão convidados. Para levar pais e alunos foram contratados sete ônibus, identificados como A, B, C, D, E, F e G. Para permitir uma maior escolha das famílias, os sete ônibus deverão partir cada um em horário diferente, seguindo as seguintes restrições: • os ônibus devem partir sábado, nos seguintes horários: 6:00, 7:00, 8:00, 9:00, 10:00, 11:00 e 12:00; • o ônibus A deve partir às 6:00; • o ônibus E deve partir após o ônibus C e também após o ônibus B; • os ônibus D, F e G devem partir em horários consecutivos, nessa ordem.",
+        "pergunta": "Se o ônibus G for escalado para partir às 9:00, o ônibus E deve ser escalado para partir às",
+        "alternativas": {
+          "A": "07:00",
+          "B": "08:00",
+          "C": "10:00",
+          "D": "11:00",
+          "E": "12:00"
+        },
+        "gabarito": "E",
+        "justificativa_tecnica": "D,F,G consecutivos e G às 9h → D:7h, F:8h, G:9h.\nA está às 6h. Sobram 10h, 11h, 12h para B, C, E.\nE deve ser após B e C → E é o último dos três → 12h.\n\nResposta: E (12:00)."
+      },
+      "objetivos": {
+        "conceito": "Ordenação e classificação",
+        "qualidade_central": "Raciocínio lógico",
+        "habilidade_central": "analisar como a fixação de um elemento propaga efeitos em cadeia sobre os demais",
+        "nivel_bloom": "analisar",
+        "contexto": "a escala de partida dos ônibus de uma excursão escolar"
+      }
+    },
+    {
+      "origem": "obi",
+      "questao": {
+        "question_design_thought": "A questão avalia 'Analisar' porque exige decompor duas estruturas ao mesmo tempo — quem luta contra quem, e em que ordem as lutas acontecem — e testar, para cada lutador, se ele sobrevive a todos os pareamentos possíveis. Não basta achar uma solução: é preciso examinar o espaço inteiro.",
+        "contexto": "Durante uma exibição de artes marciais, os quatro mestres, E, F, G e H irão lutar cada um com somente um dos aprendizes, A, B, C e D. As quatro lutas ocorrerão uma em seguida da outra, da primeira à quarta, de acordo com as seguintes regras: • C luta em algum momento antes de F. • G luta em algum momento antes de B. • D luta em algum momento depois de B e em algum momento depois de C. • B e F não lutam um contra o outro.",
+        "pergunta": "Qual dos seguintes lutadores pode lutar com qualquer um dos quatro oponentes do outro grupo?",
+        "alternativas": {
+          "A": "C",
+          "B": "F",
+          "C": "B",
+          "D": "D",
+          "E": "H"
+        },
+        "gabarito": "E",
+        "justificativa_tecnica": "As regras de ordem (C antes de F, G antes de B, D depois de B e de C) impedem que certos lutadores sejam pareados entre si: um pareamento colocaria os dois na MESMA luta, o que contradiria a ordem exigida.\n- C não pode lutar com F (teriam de estar na mesma luta).\n- G não pode lutar com B, pelo mesmo motivo.\n- D não pode lutar com B nem com C.\n- B e F estão proibidos explicitamente.\n\nH não aparece em nenhuma regra de ordem nem na proibição. Exemplo com H contra D: lutas (G,C), (E,B), (F,A), (H,D) nessa ordem — C antes de F ✓, G antes de B ✓, D depois de B e de C ✓, B não enfrenta F ✓.\n\nResposta: E."
+      },
+      "objetivos": {
+        "conceito": "Restrições simultâneas",
+        "qualidade_central": "Análise sistemática de casos",
+        "habilidade_central": "decompor o pareamento e a ordem das lutas e verificar quais combinações as regras tornam impossíveis",
+        "nivel_bloom": "analisar",
+        "contexto": "uma exibição de artes marciais entre mestres e aprendizes"
+      }
+    },
+    {
+      "origem": "obi",
+      "questao": {
+        "question_design_thought": "A questão avalia 'Analisar' porque exige analisar as restrições para cada irmão e deduzir qual deles é impossibilitado de trabalhar na quarta-feira, identificando relações e padrões.",
+        "contexto": "Cinco irmãos, José, Karina, Laura, Maria e Nilo revezam-se para cuidar da quitanda da família de segunda-feira a sexta-feira. A quitanda deve ter exatamente dois irmãos trabalhando em cada dia, respeitando as seguintes condições: • cada irmão deve trabalhar pelo menos um dia; • nenhum irmão pode trabalhar três dias consecutivos; • Karina deve trabalhar na segunda-feira; • Maria deve trabalhar na quinta-feira e na sexta-feira; • José não pode trabalhar nos mesmos dias que Karina trabalhar.",
+        "pergunta": "Qualquer um dos irmãos pode estar trabalhando na quarta-feira, exceto:",
+        "alternativas": {
+          "A": "José",
+          "B": "Karina",
+          "C": "Laura",
+          "D": "Maria",
+          "E": "Nilo"
+        },
+        "gabarito": "D",
+        "justificativa_tecnica": "Maria trabalha na quinta e sexta. Se também trabalhasse na quarta, seriam 3 dias consecutivos (qua-qui-sex), violando a restrição. Maria não pode trabalhar na quarta.\n\nOs demais podem trabalhar na quarta sem violar nenhuma regra.\n\nResposta: D (Maria)."
+      },
+      "objetivos": {
+        "conceito": "Restrições simultâneas",
+        "qualidade_central": "Raciocínio lógico",
+        "habilidade_central": "deduzir qual elemento é impossibilitado por um conjunto de restrições em um dia específico",
+        "nivel_bloom": "analisar",
+        "contexto": "três irmãos que se revezam no atendimento da quitanda da família"
+      }
+    },
+    {
+      "origem": "obi",
+      "questao": {
+        "question_design_thought": "A questão avalia 'Analisar' porque exige decompor as restrições condicionais e analisar suas consequências em cadeia para determinar qual candidato é excluído quando R está presente.",
+        "contexto": "Será criado um grupo de quatro astronautas para tripular um ônibus espacial que orbitará ao redor da Terra. Como candidatos existem quatro físicos: F, G, H e I, e quatro matemáticos: R, S, T e U. Para a seleção são consideradas as seguintes condições: • O grupo deve ser formado por exatamente dois físicos e dois matemáticos. • F ou G deve estar presente no grupo, mas não ambos. • Se R está no grupo então H também deve estar. • Se T está no grupo então H não pode estar.",
+        "pergunta": "Se R está no grupo, qual dos seguintes candidatos não pode estar?",
+        "alternativas": {
+          "A": "H.",
+          "B": "I.",
+          "C": "S.",
+          "D": "T.",
+          "E": "U."
+        },
+        "gabarito": "D",
+        "justificativa_tecnica": "R está no grupo → H deve estar (regra 3).\nT→¬H, mas H está → T não pode estar.\n\nA: H deve estar. Pode. ✓\nB: I pode estar. ✓\nC: S pode estar. ✓\nD: T não pode (T→¬H contradiz H presente). ✗\nE: U pode estar. ✓\n\nResposta: D (T)."
+      },
+      "objetivos": {
+        "conceito": "Condicionais",
+        "qualidade_central": "Raciocínio lógico",
+        "habilidade_central": "analisar as consequências em cadeia de condições encadeadas para excluir um candidato",
+        "nivel_bloom": "analisar",
+        "contexto": "a seleção da tripulação de uma missão espacial"
+      }
+    }
+  ],
+  "avaliar": [
+    {
+      "origem": "obi",
+      "questao": {
+        "question_design_thought": "A questão avalia o nível 'Avaliar' porque exige que o aluno julgue cada alternativa contra múltiplos critérios simultâneos (sênior, inglês, restrição de Denise) e determine qual é a única atribuição válida. Requer julgamento crítico e verificação.",
+        "contexto": "O engenheiro-chefe de uma empresa de desenvolvimento de software está atribuindo funcionários a cada um dos três novos projetos, identificados como Projeto 1, Projeto 2 e Projeto 3. Exatamente dois dos funcionários seguintes devem ser atribuídos a cada um dos projetos: Alice, Bia, Clara, Denise, Eduardo e Felipe. Cada funcionário deve trabalhar em um único projeto. Alice, Bia e Clara são engenheiras sênior; os demais são engenheiros júnior. Alice, Denise e Eduardo falam inglês, os demais não falam inglês. O engenheiro-chefe deve atribuir os funcionários aos projetos de acordo com os seguintes requisitos: • pelo menos uma engenheira sênior deve trabalhar em cada projeto; • pelo menos um funcionário que fale inglês deve trabalhar em cada projeto; • Denise somente pode trabalhar no Projeto 1 ou no Projeto 2.",
+        "pergunta": "Qual das seguintes listas seguintes é uma atribuição válida de funcionários aos projetos?",
+        "alternativas": {
+          "A": "Denise e Felipe / Eduardo e Bia / Alice e Clara",
+          "B": "Denise e Bia / Eduardo e Felipe / Alice e Clara",
+          "C": "Eduardo e Clara / Denise e Bia / Alice e Felipe",
+          "D": "Eduardo e Clara / Alice e Bia / Denise e Felipe",
+          "E": "Alice e Felipe / Denise e Eduardo / Bia e Clara"
+        },
+        "gabarito": "C",
+        "justificativa_tecnica": "Verificando C: P1(Eduardo+Clara) → sênior:Clara✓, inglês:Eduardo✓. P2(Denise+Bia) → sênior:Bia✓, inglês:Denise✓, Denise no P2✓. P3(Alice+Felipe) → sênior:Alice✓, inglês:Alice✓.\n\nA: P1 sem sênior. B: P2 sem sênior e sem inglês. D: Denise no P3 viola restrição. E: P3 sem inglês."
+      },
+      "objetivos": {
+        "conceito": "Restrições simultâneas",
+        "qualidade_central": "Argumentação e justificativa",
+        "habilidade_central": "julgar cada alternativa contra múltiplos critérios e apontar a única válida",
+        "nivel_bloom": "avaliar",
+        "contexto": "a distribuição dos funcionários de uma empresa entre três projetos"
+      }
+    },
+    {
+      "origem": "obi",
+      "questao": {
+        "question_design_thought": "A questão avalia 'Avaliar' porque pede um julgamento sobre cinco afirmações: o aluno precisa decidir qual delas é impossível, e não apenas encontrar uma execução válida. Exige confrontar cada alternativa com o conjunto de restrições.",
+        "contexto": "Um computador é utilizado para executar cinco programas: planilha eletrônica, navegador de internet, editor de texto, tocador de MP3 e gravador de CD. Devido a como os recursos do computador (processador, memória, discos) são usados por cada programa, o computador somente pode executar os programas obedecendo às seguintes restrições: • O computador não pode executar a planilha e o editor ao mesmo tempo. • O computador não pode executar a planilha e o gravador ao mesmo tempo. • Quando o computador executa o tocador de MP3, não pode executar qualquer dos seguintes programas ao mesmo tempo: a planilha, o editor ou o gravador.",
+        "pergunta": "Qual das seguintes alternativas não pode ser verdadeira?",
+        "alternativas": {
+          "A": "O computador executa a planilha ao mesmo tempo que o navegador.",
+          "B": "O computador executa o navegador e o editor ao mesmo tempo.",
+          "C": "O computador executa o tocador MP3 ao mesmo tempo que dois outros programas diferentes.",
+          "D": "O computador executa o gravador ao mesmo tempo que dois outros programas diferentes.",
+          "E": "O computador executa o navegador ao mesmo tempo que dois outros programas diferentes."
+        },
+        "gabarito": "C",
+        "justificativa_tecnica": "A terceira restrição proíbe o tocador de MP3 de rodar junto com a planilha, o editor E o gravador. Dos cinco programas, sobra apenas o navegador como companhia possível — ou seja, no máximo UM outro programa. Logo, MP3 com dois outros é impossível.\n\nAs demais são possíveis, por exemplo:\n- D: gravador + navegador + editor (o gravador só conflita com planilha e MP3).\n- E: navegador + editor + gravador.\n\nResposta: C."
+      },
+      "objetivos": {
+        "conceito": "Restrições simultâneas",
+        "qualidade_central": "Argumentação e justificativa",
+        "habilidade_central": "julgar quais combinações de execução simultânea as restrições de recurso tornam impossíveis",
+        "nivel_bloom": "avaliar",
+        "contexto": "programas disputando os recursos de um computador"
+      }
+    },
+    {
+      "origem": "obi",
+      "questao": {
+        "question_design_thought": "A questão avalia 'Avaliar' porque o aluno deve julgar cada opção de compra contra as regras e identificar qual viola alguma condição — requer avaliação crítica e verificação.",
+        "contexto": "A mãe de Lucas pediu-lhe que fosse à feira e comprasse alguns ingredientes para o almoço. A escolha poderia ser livre entre os itens: Alface, Alho, Banana, Cebola, Couve, Maçã, Pêra e Tomate; mas com algumas condições: • Lucas deve comprar Alface ou Couve, mas não ambos. • A Maçã deve ser comprada. • Se comprar Alface deve comprar também Tomate. • Lucas deve comprar Banana ou Pêra, ou ambas. • Lucas só pode comprar Cebola se comprar Alho.",
+        "pergunta": "Qual das opções abaixo mostra uma compra ERRADA na feira?",
+        "alternativas": {
+          "A": "Alface - Maçã - Banana - Pêra.",
+          "B": "Couve - Pêra - Tomate - Maçã.",
+          "C": "Maçã - Cebola - Alho - Couve - Banana.",
+          "D": "Banana - Couve - Tomate - Maçã - Alho.",
+          "E": "Tomate - Pêra - Alface - Maçã."
+        },
+        "gabarito": "A",
+        "justificativa_tecnica": "A: Alface sem Tomate → viola regra 3 (se Alface → Tomate). ERRADA.\nB: Couve (sem Alface)✓, Maçã✓, Pêra✓. OK.\nC: Cebola com Alho✓, Couve (sem Alface)✓, Maçã✓, Banana✓. OK.\nD: Couve (sem Alface)✓, Maçã✓, Banana✓. OK.\nE: Alface com Tomate✓, Maçã✓, Pêra✓. OK.\n\nResposta: A."
+      },
+      "objetivos": {
+        "conceito": "Condicionais",
+        "qualidade_central": "Argumentação e justificativa",
+        "habilidade_central": "julgar cada opção contra as regras e identificar a que viola alguma condição",
+        "nivel_bloom": "avaliar",
+        "contexto": "uma ida à feira com uma lista de compras cheia de condições"
+      }
+    },
+    {
+      "origem": "obi",
+      "questao": {
+        "question_design_thought": "A questão avalia 'Avaliar' porque exige julgar, para cada página, se ela poderia ocupar o topo do ranking. A chave está em perceber que uma das condições já impede, por construção, que determinada página seja a mais popular — um julgamento sobre a estrutura das restrições, não sobre um caso particular.",
+        "contexto": "Empresas de busca na internet classificam as páginas da Internet de acordo com a sua “popularidade”. A popularidade de uma página X pode ser medida, por exemplo, pelo número de referências (links) de todas as outras páginas para X. Estamos interessados em seis páginas – P, Q, R, S, T e U –, que têm popularidades diferentes entre si. As seguintes relações são conhecidas: • P é mais popular do que Q ou R, mas não mais popular do que ambas. • U é menos popular do que R. • Se Q é menos popular do que R, então nem S nem U são mais populares do que T. • Se Q é mais popular do que R, então S é mais popular do que ambas T e U.",
+        "pergunta": "Qual das seguintes não poderia ser a página mais popular?",
+        "alternativas": {
+          "A": "R",
+          "B": "P",
+          "C": "S",
+          "D": "Q",
+          "E": "T"
+        },
+        "gabarito": "B",
+        "justificativa_tecnica": "A primeira condição diz que P é mais popular do que Q OU do que R, mas NÃO do que ambas. Ou seja: existe sempre uma dessas duas páginas que é mais popular do que P.\n\nSe há alguém acima de P em qualquer cenário, P nunca ocupa o topo.\n\nResposta: B."
+      },
+      "objetivos": {
+        "conceito": "Ordenação e comparação",
+        "qualidade_central": "Argumentação e justificativa",
+        "habilidade_central": "julgar quais posições do ranking cada página pode ocupar a partir de comparações parciais",
+        "nivel_bloom": "avaliar",
+        "contexto": "o ranking de popularidade de páginas em um buscador"
+      }
+    },
+    {
+      "origem": "obi",
+      "questao": {
+        "question_design_thought": "A questão avalia 'Avaliar' porque pede para julgar qual afirmação é possível, exigindo construir ou descartar arranjos completos. Cada alternativa é uma hipótese a ser testada contra as três regras de posicionamento.",
+        "contexto": "Em um prédio de uma companhia existem seis vagas de estacionamento, separadas das demais vagas, para os diretores da empresa. Elas estão dispostas uma ao lado da outra e são numeradas da esquerda para a direita de um a seis. Estas vagas são ocupadas por exatamente seis carros: C, D, F, H, O e V. As seguintes regras também são aplicadas: • Há exatamente três carros entre V e D. • Existe no mínimo um carro entre O e F. • C é adjacente a somente um único carro.",
+        "pergunta": "Qual das seguintes afirmações pode ser verdadeira?",
+        "alternativas": {
+          "A": "D está na terceira vaga a partir da esquerda.",
+          "B": "C está imediatamente ao lado de O.",
+          "C": "O está na terceira vaga a partir da esquerda.",
+          "D": "V está na quarta vaga a partir da esquerda.",
+          "E": "D está imediatamente ao lado de H."
+        },
+        "gabarito": "C",
+        "justificativa_tecnica": "Três carros entre V e D significa |posição(V) − posição(D)| = 4, logo o par ocupa {1,5} ou {2,6}.\n'C é adjacente a somente um carro' só acontece nas pontas: C está na vaga 1 ou na 6.\n\nArranjo com C na vaga 1: V=2 e D=6 (o par {1,5} fica indisponível, pois a vaga 1 é de C). Sobram as vagas 3, 4 e 5 para F, H e O. Como O e F precisam de ao menos um carro entre eles, ficam em 3 e 5, e H na 4.\n\nEntão C=1, V=2, O=3, H=4, F=5, D=6 satisfaz todas as regras — e nele O está na terceira vaga.\n\nResposta: C."
+      },
+      "objetivos": {
+        "conceito": "Restrições simultâneas",
+        "qualidade_central": "Análise sistemática de casos",
+        "habilidade_central": "julgar quais posições são possíveis a partir de restrições de distância e adjacência",
+        "nivel_bloom": "avaliar",
+        "contexto": "as vagas de estacionamento dos diretores de uma empresa"
+      }
+    }
+  ]
+}

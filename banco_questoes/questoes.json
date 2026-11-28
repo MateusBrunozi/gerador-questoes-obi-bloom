@@ -1,0 +1,458 @@
+[
+  {
+    "id": "1083860a2a30",
+    "nivel_bloom": "analisar",
+    "objetivos_educacionais": {
+      "conceito": "Codificação e representação de símbolos",
+      "qualidade_central": "Pensamento computacional",
+      "habilidade_central": "decompor o problema para determinar a correspondência entre símbolos codificados e o que eles representam",
+      "nivel_bloom": "analisar",
+      "contexto": "uma trilha de escoteiros com placas de sinalização"
+    },
+    "contexto": "Uma trilha de escoteiros possui placas de sinalização com códigos numéricos. A tabela de correspondência é a seguinte: 1 = Refúgio; 2 = Rio; 3 = Cachoeira; 4 = Clareira; 5 = Pico. A trilha começa na placa com o código 3.",
+    "pergunta": "Qual é o local que os escoteiros encontrarão na próxima placa da trilha?",
+    "alternativas": {
+      "A": "Refúgio",
+      "B": "Rio",
+      "C": "Pico",
+      "D": "Clareira",
+      "E": "Cachoeira"
+    },
+    "gabarito": "D",
+    "justificativa": "A trilha começa com o código 3 (Cachoeira). A tabela de correspondência indica que o código 4 representa a Clareira. Portanto, a próxima placa indicará a Clareira.",
+    "modelo": "google/gemma-3-4b",
+    "versao_prompt": "agosto-2025-v1"
+  },
+  {
+    "id": "14814ec0d971",
+    "nivel_bloom": "analisar",
+    "objetivos_educacionais": {
+      "conceito": "Algoritmos passo a passo",
+      "qualidade_central": "Pensamento algorítmico",
+      "habilidade_central": "decompor o problema para determinar o resultado de um procedimento descrito em linguagem natural",
+      "nivel_bloom": "analisar",
+      "contexto": "uma feira de ciências escolar organizada por três amigos"
+    },
+    "contexto": "Três amigos – Ana, Bruno e Carla – estão organizando uma feira de ciências escolar. As regras são: • A primeira pessoa (Ana) monta os stands. • A segunda pessoa (Bruno) traz os materiais. • A terceira pessoa (Carla) organiza as atividades. • Se Ana terminar antes de Bruno, então Bruno traz os materiais após Ana. Caso contrário, Bruno traz os materiais antes de Ana.",
+    "pergunta": "Se Ana termina de montar os stands 2 horas antes de Bruno iniciar a tarefa de trazer os materiais, qual das seguintes afirmações é verdadeira?",
+    "alternativas": {
+      "A": "Bruno traz os materiais antes de Ana.",
+      "B": "Ana traz os materiais antes de Bruno.",
+      "C": "Carla organiza as atividades imediatamente após Ana e Bruno.",
+      "D": "Bruno traz os materiais após Ana.",
+      "E": "Nenhuma das alternativas anteriores."
+    },
+    "gabarito": "D",
+    "justificativa": "A restrição diz que se Ana termina antes de Bruno, Bruno traz os materiais depois de Ana. A questão afirma que Ana termina 2 horas antes de Bruno iniciar a tarefa. Portanto, Bruno deve trazer os materiais após Ana. As outras alternativas são inválidas com base nas regras dadas.",
+    "modelo": "google/gemma-3-4b",
+    "versao_prompt": "agosto-2025-v1"
+  },
+  {
+    "id": "30d534af9e41",
+    "nivel_bloom": "analisar",
+    "objetivos_educacionais": {
+      "conceito": "Condicionais",
+      "qualidade_central": "Abstração e modelagem do problema",
+      "habilidade_central": "decompor o problema para determinar o desfecho de uma regra condicional aplicada a um caso",
+      "nivel_bloom": "analisar",
+      "contexto": "uma estação de trem de brinquedo com trilhos e desvios"
+    },
+    "contexto": "Uma estação de trem possui trilhos principais e desvios. Uma locomotiva pode seguir o trilho principal se não houver outro trem no mesmo trilho. Se houver outro trem no trilho principal, a locomotiva deve usar o desvio. No momento em que a locomotiva Azul entra no trilho principal, um trem Vermelho já está seguindo esse trilho.",
+    "pergunta": "Qual será o percurso da Locomotiva Azul?",
+    "alternativas": {
+      "A": "Diretamente pelo trilho principal.",
+      "B": "Usando o desvio.",
+      "C": "Parando na estação.",
+      "D": "Esperando até que o trem Vermelho termine de passar.",
+      "E": "Desviando em um ponto aleatório da estação."
+    },
+    "gabarito": "B",
+    "justificativa": "A regra diz: ‘Se houver outro trem no mesmo trilho, use o desvio’. Como o trem Vermelho já está seguindo o trilho principal, a Locomotiva Azul deve usar o desvio para evitar colisão. A alternativa B é a única que corresponde à aplicação da regra em um caso específico.",
+    "modelo": "google/gemma-3-4b",
+    "versao_prompt": "agosto-2025-v1"
+  },
+  {
+    "id": "56a57e1252be",
+    "nivel_bloom": "analisar",
+    "objetivos_educacionais": {
+      "conceito": "Grafos e caminhos",
+      "qualidade_central": "Abstração e modelagem do problema",
+      "habilidade_central": "decompor o problema para determinar a correspondência entre símbolos codificados e o que eles representam",
+      "nivel_bloom": "analisar",
+      "contexto": "uma estação de trem de brinquedo com trilhos e desvios"
+    },
+    "contexto": "Uma estação de trem possui seis plataformas (1-6) conectadas por trilhos retos e desvios. Os desvios são indicados pelos seguintes símbolos: ▲ (desvio à esquerda), ▼ (desvio à direita), ⬢ (caminho reto), ⊠ (desvio em cruzamento). O trem só pode seguir um caminho por vez. Se o trem estiver usando um desvio, ele não pode usar o caminho reto adjacente.",
+    "pergunta": "Se o símbolo ▲ indica um desvio à esquerda e ⬢ indica um caminho reto, qual símbolo representa um desvio à direita?",
+    "alternativas": {
+      "A": "⊠",
+      "B": "▲",
+      "C": "▼",
+      "D": "⬢",
+      "E": "□"
+    },
+    "gabarito": "C",
+    "justificativa": "O enunciado estabelece que ▲ significa desvio à esquerda e ⬢ significa caminho reto. Como o trem não pode usar um caminho reto adjacente a um desvio, e um desvio à direita é o oposto de um desvio à esquerda, então o símbolo para um desvio à direita deve ser o oposto do símbolo para um desvio à esquerda, que é ▼.\n\nA: ⊠ representa um desvio em cruzamento.\nB: ▲ representa um desvio à esquerda.\nC: ▼ representa um desvio à direita (a resposta correta).\nD: ⬢ representa um caminho reto.\nE: □ não é uma representação de um desvio.",
+    "modelo": "google/gemma-3-4b",
+    "versao_prompt": "agosto-2025-v1"
+  },
+  {
+    "id": "a06c9b993d56",
+    "nivel_bloom": "analisar",
+    "objetivos_educacionais": {
+      "conceito": "Restrições simultâneas",
+      "qualidade_central": "Pensamento algorítmico",
+      "habilidade_central": "decompor o problema para determinar qual restrição torna determinada configuração inviável",
+      "nivel_bloom": "analisar",
+      "contexto": "uma estação de trem de brinquedo com trilhos e desvios"
+    },
+    "contexto": "Uma estação de trem com 4 trilhos (1,2,3,4) e 3 estações (A, B, C). Uma locomotiva pode iniciar no trilho 1 e seguir para A ou B. Se a locomotiva for para B, deve desviar para o trilho 2 antes de ir para C. Não pode haver duas locomotivas na estação C.",
+    "pergunta": "Qual das seguintes configurações é impossível?",
+    "alternativas": {
+      "A": "Uma locomotiva na estação A e outra na estação B.",
+      "B": "Uma locomotiva na estação A e outra na estação C.",
+      "C": "Uma locomotiva na estação B e outra na estação C.",
+      "D": "Duas locomotivas na estação A.",
+      "E": "Duas locomotivas na estação C."
+    },
+    "gabarito": "E",
+    "justificativa": "A regra de que não pode haver duas locomotivas na estação C é a chave. Se houver uma na estação B e outra na estação C, essa configuração é válida. No entanto, se houver uma na estação C, a segunda locomotiva não pode estar na estação C.\n\nA e B são válidos. D é possível com uma locomotiva na A.\n\nResposta: E (Duas locomotivas na estação C).",
+    "modelo": "google/gemma-3-4b",
+    "versao_prompt": "agosto-2025-v1"
+  },
+  {
+    "id": "6a979762af0c",
+    "nivel_bloom": "aplicar",
+    "objetivos_educacionais": {
+      "conceito": "Sequências e padrões",
+      "qualidade_central": "Raciocínio lógico",
+      "habilidade_central": "aplicar as regras dadas para determinar a regra que governa uma sequência",
+      "nivel_bloom": "aplicar",
+      "contexto": "um zoológico organizando o horário de alimentação"
+    },
+    "contexto": "Um zoológico tem três animais: leão, tigre e urso. O horário de alimentação é definido da seguinte forma: • O leão sempre come primeiro. • O tigre come logo depois do leão. • O urso come no final do dia, após o tigre. A equipe precisa organizar a ordem de alimentação para os próximos três dias.",
+    "pergunta": "Qual será a ordem de alimentação nos próximos três dias?",
+    "alternativas": {
+      "A": "Leão, Tigre, Urso",
+      "B": "Tigre, Leão, Urso",
+      "C": "Urso, Leão, Tigre",
+      "D": "Leão, Urso, Tigre",
+      "E": "Tigre, Urso, Leão"
+    },
+    "gabarito": "A",
+    "justificativa": "As regras são: leão sempre primeiro; tigre logo depois do leão; urso no final. Portanto, a ordem é sempre leão, tigre e urso. Resposta: A.",
+    "modelo": "google/gemma-3-4b",
+    "versao_prompt": "agosto-2025-v1"
+  },
+  {
+    "id": "b191cc9cd2d6",
+    "nivel_bloom": "aplicar",
+    "objetivos_educacionais": {
+      "conceito": "Condicionais",
+      "qualidade_central": "Pensamento algorítmico",
+      "habilidade_central": "aplicar as regras dadas para determinar o efeito combinado de várias condições encadeadas",
+      "nivel_bloom": "aplicar",
+      "contexto": "um zoológico organizando o horário de alimentação"
+    },
+    "contexto": "O zoológico tem três animais: Leão (L), Macaco (M) e Girafa (G). O horário de alimentação é definido pelas seguintes regras:\n\n1. Se o Leão estiver no recinto, ele deve ser alimentado antes do Macaco.\n2. Se o Macaco estiver no recinto, ele deve ser alimentado antes da Girafa.\n3. Se o Leão não estiver no recinto, ele pode ser alimentado em qualquer ordem.",
+    "pergunta": "Se o Leão está no recinto, qual a ordem de alimentação correta?",
+    "alternativas": {
+      "A": "Leão, Macaco, Girafa",
+      "B": "Macaco, Leão, Girafa",
+      "C": "Leão, Girafa, Macaco",
+      "D": "Girafa, Leão, Macaco",
+      "E": "Macaco, Girafa, Leão"
+    },
+    "gabarito": "A",
+    "justificativa": "Regra 1: Se o Leão está no recinto, ele deve ser alimentado antes do Macaco.\n\nAlternativa A (Leão, Macaco, Girafa) segue todas as regras:\n*   O Leão é alimentado primeiro.\n*   O Macaco é alimentado depois do Leão (devido à regra 1).\n*   A Girafa é alimentada por último (não há restrições adicionais).",
+    "modelo": "google/gemma-3-4b",
+    "versao_prompt": "agosto-2025-v1"
+  },
+  {
+    "id": "d4ddc379bc59",
+    "nivel_bloom": "aplicar",
+    "objetivos_educacionais": {
+      "conceito": "Condicionais",
+      "qualidade_central": "Análise sistemática de casos",
+      "habilidade_central": "aplicar as regras dadas para determinar o desfecho de uma regra condicional aplicada a um caso",
+      "nivel_bloom": "aplicar",
+      "contexto": "um ateliê de artesanato pintando peças de cerâmica"
+    },
+    "contexto": "Um ateliê de cerâmica recebe um lote de 10 peças de cerâmica. As peças são inicialmente brancas. O artista pode pintar as peças usando apenas três cores: azul, vermelho e amarelo. As regras são:\n• Cada peça só pode ser pintada com uma única cor.\n• Não é permitido que duas peças adjacentes tenham a mesma cor.",
+    "pergunta": "Qual das seguintes peças NÃO pode ser pintada seguindo as regras do ateliê?",
+    "alternativas": {
+      "A": "Uma peça pintada de azul, seguida por uma peça pintada de vermelho.",
+      "B": "Uma peça pintada de amarelo, seguida por uma peça pintada de amarelo.",
+      "C": "Uma peça pintada de vermelho, seguida por uma peça pintada de azul.",
+      "D": "Uma peça pintada de azul, seguida por uma peça pintada de amarelo.",
+      "E": "Todas as peças podem ser pintadas."
+    },
+    "gabarito": "B",
+    "justificativa": "A regra impede que duas peças adjacentes tenham a mesma cor. Se uma peça é pintada de amarelo, a próxima peça não pode ser amarela. Alternativa B viola esta regra.\n\nA: Azul seguida de vermelho é válido. \nC: Vermelho seguido de azul é válido. \nD: Azul seguida de amarelo é válido. \nE: Todas as outras alternativas são válidas seguindo as regras dadas.",
+    "modelo": "google/gemma-3-4b",
+    "versao_prompt": "agosto-2025-v1"
+  },
+  {
+    "id": "3a97a7bb792a",
+    "nivel_bloom": "avaliar",
+    "objetivos_educacionais": {
+      "conceito": "Algoritmos passo a passo",
+      "qualidade_central": "Análise sistemática de casos",
+      "habilidade_central": "julgar, contra os critérios do enunciado, a ordem correta das etapas de um procedimento",
+      "nivel_bloom": "avaliar",
+      "contexto": "um festival de pipas com regras de largada"
+    },
+    "contexto": "Um festival de pipas está acontecendo. Os competidores devem seguir estas regras para lançar suas pipas: 1. Escolha o local da sua pipa, que deve estar em uma área aberta e livre de obstáculos. 2. Ajuste a corda da pipa até que ela fique equilibrada. 3. Lance a pipa com um movimento suave e contínuo, evitando movimentos bruscos. 4. Capture a pipa no ar, usando as mãos para controlar sua trajetória. 5. Após capturar a pipa, coloque-a de volta em sua base original.\n\nUm competidor relata a ordem em que realizou os passos para lançar a pipa e você precisa verificar se a sequência está correta.",
+    "pergunta": "Qual das seguintes sequências de passos representa a ordem correta para um competidor lançar uma pipa no festival?",
+    "alternativas": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "3, 1, 5, 2, 4",
+      "C": "5, 4, 2, 1, 3",
+      "D": "2, 3, 1, 5, 4",
+      "E": "4, 1, 2, 3, 5"
+    },
+    "gabarito": "A",
+    "justificativa": "A sequência correta (1, 2, 3, 4, 5) segue a ordem lógica dos passos descritos no enunciado: primeiro, escolher o local; depois, ajustar a corda; então, lançar a pipa; em seguida, capturá-la e, finalmente, colocá-la de volta na base. As outras alternativas violam essa ordem.\n\nResposta: A.",
+    "modelo": "google/gemma-3-4b",
+    "versao_prompt": "agosto-2025-v1"
+  },
+  {
+    "id": "5f3c03bcb3f9",
+    "nivel_bloom": "avaliar",
+    "objetivos_educacionais": {
+      "conceito": "Otimização simples",
+      "qualidade_central": "Pensamento computacional",
+      "habilidade_central": "julgar, contra os critérios do enunciado, a escolha que minimiza ou maximiza um valor",
+      "nivel_bloom": "avaliar",
+      "contexto": "um torneio de jogos de tabuleiro entre turmas"
+    },
+    "contexto": "Duas turmas de alunos estão participando de um torneio de jogos de tabuleiro. Cada turma escolhe 3 jogos para jogar em um dia. O número de pontos que uma turma ganha em cada jogo é determinado pelo seguinte modo: se a turma jogar contra outra turma que tenha o mesmo número de jogadores, ganha 2 pontos; caso contrário, ganha 1 ponto. No final do dia, cada turma pode jogar no máximo 5 jogos. A turma A quer maximizar a quantidade total de pontos que ganha no dia. A turma B quer minimizar a quantidade total de pontos que ganha no dia.",
+    "pergunta": "Qual estratégia é mais adequada para a Turma A?",
+    "alternativas": {
+      "A": "Jogar contra todas as turmas, sem se preocupar com o número de jogadores.",
+      "B": "Jogar contra turmas que tenham o mesmo número de jogadores, buscando sempre obter 2 pontos por jogo.",
+      "C": "Jogar apenas contra turmas que tenham mais jogadores, buscando sempre obter 1 ponto por jogo.",
+      "D": "Escolher aleatoriamente os jogos a serem jogados, sem considerar o número de jogadores das outras turmas.",
+      "E": "Jogar contra turmas que tenham menos jogadores, buscando sempre obter 2 pontos por jogo."
+    },
+    "gabarito": "B",
+    "justificativa": "Para maximizar a pontuação, a Turma A deve jogar contra turmas com o mesmo número de jogadores, pois isso garante 2 pontos por jogo. Se jogasse contra turmas diferentes, garantiria apenas 1 ponto, e não conseguiria aumentar a pontuação.\n\nA: Jogar contra todas as turmas resulta em 1 ponto por jogo.\nC & E: Jogar contra turmas com mais ou menos jogadores também garante 1 ponto por jogo.\nD: Escolher aleatoriamente não otimiza a pontuação.",
+    "modelo": "google/gemma-3-4b",
+    "versao_prompt": "agosto-2025-v1"
+  },
+  {
+    "id": "5fa13b199115",
+    "nivel_bloom": "avaliar",
+    "objetivos_educacionais": {
+      "conceito": "Condicionais",
+      "qualidade_central": "Análise sistemática de casos",
+      "habilidade_central": "julgar, contra os critérios do enunciado, o desfecho de uma regra condicional aplicada a um caso",
+      "nivel_bloom": "avaliar",
+      "contexto": "um zoológico organizando o horário de alimentação"
+    },
+    "contexto": "O zoológico possui três animais: leão (L), macaco (M) e elefante (E). Para alimentar os animais, eles devem receber comida em horários específicos. A regra de alimentação é a seguinte: Se o leão estiver sendo alimentado, então o macaco também deve estar sendo alimentado. O zoológico está programando os horários de alimentação dos animais e cada animal pode ser alimentado uma vez por dia.",
+    "pergunta": "Se o zoológico decide alimentar o leão (L) hoje, qual das seguintes afirmações é necessariamente verdadeira?",
+    "alternativas": {
+      "A": "O macaco (M) também será alimentado.",
+      "B": "O elefante (E) não será alimentado.",
+      "C": "O leão (L) e o macaco (M) serão alimentados em horários diferentes.",
+      "D": "O zoológico vai alimentar o elefante (E).",
+      "E": "O macaco (M) também pode não ser alimentado."
+    },
+    "gabarito": "A",
+    "justificativa": "A regra estabelece uma condição: Se L é alimentado, então M também deve ser. Essa é uma implicação lógica. Portanto, se o zoológico alimenta o leão, a consequente (M também é alimentado) deve ser verdadeira.\n\nAs outras alternativas são descartadas porque não estão relacionadas diretamente com a regra dada.",
+    "modelo": "google/gemma-3-4b",
+    "versao_prompt": "agosto-2025-v1"
+  },
+  {
+    "id": "89c9eeca5c18",
+    "nivel_bloom": "avaliar",
+    "objetivos_educacionais": {
+      "conceito": "Representação numérica e padrões",
+      "qualidade_central": "Análise sistemática de casos",
+      "habilidade_central": "julgar, contra os critérios do enunciado, a propriedade que caracteriza um conjunto de números",
+      "nivel_bloom": "avaliar",
+      "contexto": "uma cozinha comunitária preparando receitas em etapas"
+    },
+    "contexto": "Uma cozinha comunitária está preparando receitas em etapas. A cozinheira Ana registrou os tempos (em minutos) das etapas da receita: 12, 18, 24, 30, 36. Ela quer encontrar uma regra que determine o tempo de cada etapa. Os seguintes critérios são conhecidos:\n\n• O tempo de cada etapa é um múltiplo de 6.\n• A diferença entre o tempo de uma etapa e o tempo da etapa anterior é sempre igual a 6.",
+    "pergunta": "Qual das seguintes afirmações descreve corretamente a regra que determina o tempo de cada etapa?",
+    "alternativas": {
+      "A": "O tempo de cada etapa é dado por uma sequência aritmética com diferença comum de 6.",
+      "B": "O tempo de cada etapa é determinado pela soma dos tempos das etapas anteriores, somando sempre 6.",
+      "C": "O tempo de cada etapa é o número par sucessivo a um múltiplo de 6.",
+      "D": "O tempo de cada etapa é dado por uma sequência geométrica com razão constante.",
+      "E": "O tempo de cada etapa é definido pela soma dos tempos das etapas anteriores, multiplicando sempre por 3."
+    },
+    "gabarito": "A",
+    "justificativa": "Os dados fornecem uma progressão aritmética (PA) com primeiro termo 12 e diferença comum 6. Cada termo é obtido somando o termo anterior a 6: 12 + 6 = 18, 18 + 6 = 24, etc. Esta é a definição de uma PA.\n\nAs outras alternativas não se encaixam nos dados fornecidos.",
+    "modelo": "google/gemma-3-4b",
+    "versao_prompt": "agosto-2025-v1"
+  },
+  {
+    "id": "151242eb1a7c",
+    "nivel_bloom": "compreender",
+    "objetivos_educacionais": {
+      "conceito": "Algoritmos passo a passo",
+      "qualidade_central": "Pensamento algorítmico",
+      "habilidade_central": "interpretar corretamente o resultado de um procedimento descrito em linguagem natural",
+      "nivel_bloom": "compreender",
+      "contexto": "uma padaria de bairro que monta encomendas de bolos"
+    },
+    "contexto": "A Padaria Do Seu Zé recebe encomendas de bolos. Para calcular a quantidade de massa necessária para um bolo com várias camadas, ele segue o seguinte procedimento: 1. Se o número de camadas for par, ele dobra a quantidade de massa que usaria para um bolo com uma única camada. 2. Se o número de camadas for ímpar, ele triplica a quantidade de massa que usaria para um bolo com uma única camada. A encomenda atual é de um bolo com 5 camadas.",
+    "pergunta": "Qual a quantidade de massa necessária para fazer esse bolo, de acordo com o procedimento da padaria?",
+    "alternativas": {
+      "A": "Dois vezes a quantidade de massa para um bolo com uma camada.",
+      "B": "Três vezes a quantidade de massa para um bolo com uma camada.",
+      "C": "Quatro vezes a quantidade de massa para um bolo com uma camada.",
+      "D": "Cinco vezes a quantidade de massa para um bolo com uma camada.",
+      "E": "Seis vezes a quantidade de massa para um bolo com uma camada."
+    },
+    "gabarito": "B",
+    "justificativa": "O procedimento é claro: número ímpar de camadas (5) -> triplicação da quantidade de massa. Uma única camada requer 1 unidade de massa. Portanto, a quantidade de massa necessária para o bolo com 5 camadas é 3 unidades.",
+    "modelo": "google/gemma-3-4b",
+    "versao_prompt": "agosto-2025-v1"
+  },
+  {
+    "id": "40a8eb899671",
+    "nivel_bloom": "compreender",
+    "objetivos_educacionais": {
+      "conceito": "Representação de dados em tabelas",
+      "qualidade_central": "Pensamento computacional",
+      "habilidade_central": "interpretar corretamente o significado de um valor dentro de uma tabela",
+      "nivel_bloom": "compreender",
+      "contexto": "um observatório amador registrando estrelas em cadernos"
+    },
+    "contexto": "Um observatório amador registrou a temperatura da noite em diferentes horas e a luminosidade das estrelas em cada hora. Os dados foram organizados na seguinte tabela:\n\n| Hora    | Temperatura (°C) | Luminosidade (Lux) |\n|---------|------------------|--------------------|\n| 20:00   | 18               | 50                 |\n| 21:00   | 17               | 60                 |\n| 22:00   | 16               | 70                 |\n| 23:00   | 15               | 80                 |\n| 00:00   | 14               | 90                 |\n\nA temperatura é medida em graus Celsius e a luminosidade em Lux.",
+    "pergunta": "Qual o valor da luminosidade das estrelas às 21:00?",
+    "alternativas": {
+      "A": "50 Lux",
+      "B": "60 Lux",
+      "C": "70 Lux",
+      "D": "80 Lux",
+      "E": "90 Lux"
+    },
+    "gabarito": "B",
+    "justificativa": "A pergunta solicita o valor da luminosidade (Lux) na hora 21:00. A tabela fornece diretamente essa informação, que é 60 Lux. A alternativa B corresponde ao valor correto encontrado na segunda coluna da linha referente à hora 21:00.",
+    "modelo": "google/gemma-3-4b",
+    "versao_prompt": "agosto-2025-v1"
+  },
+  {
+    "id": "4429ec5c5d60",
+    "nivel_bloom": "compreender",
+    "objetivos_educacionais": {
+      "conceito": "Codificação e representação de símbolos",
+      "qualidade_central": "Pensamento algorítmico",
+      "habilidade_central": "interpretar corretamente a correspondência entre símbolos codificados e o que eles representam",
+      "nivel_bloom": "compreender",
+      "contexto": "uma padaria de bairro que monta encomendas de bolos"
+    },
+    "contexto": "A padaria ‘Doce Mania’ recebe encomendas de bolos com diversas opções de cobertura e recheio. Para simplificar o processo de pedido, eles usam um sistema de codificação: 1 = Chocolate, 2 = Morango, 3 = Brigadeiro, 4 = Coco. Uma cliente entra na padaria e pede a encomenda com o seguinte código: ‘23’. A atendente precisa montar o bolo seguindo essa informação.",
+    "pergunta": "Qual a cobertura e recheio que a cliente pediu na padaria ‘Doce Mania’?",
+    "alternativas": {
+      "A": "Morango e Chocolate",
+      "B": "Morango e Brigadeiro",
+      "C": "Coco e Chocolate",
+      "D": "Morango e Coco",
+      "E": "Brigadeiro e Chocolate"
+    },
+    "gabarito": "B",
+    "justificativa": "O código ‘23’ corresponde a: 2 = Morango, 3 = Brigadeiro. Portanto, a cliente pediu um bolo com recheio de morango e cobertura de brigadeiro.",
+    "modelo": "google/gemma-3-4b",
+    "versao_prompt": "agosto-2025-v1"
+  },
+  {
+    "id": "4864ef5fa251",
+    "nivel_bloom": "compreender",
+    "objetivos_educacionais": {
+      "conceito": "Sequências e padrões",
+      "qualidade_central": "Abstração e modelagem do problema",
+      "habilidade_central": "interpretar corretamente o próximo termo de uma série de símbolos ou números",
+      "nivel_bloom": "compreender",
+      "contexto": "um festival de pipas com regras de largada"
+    },
+    "contexto": "No Festival de Pipas da Escola Estrelinha, as pipas devem ser lançadas seguindo uma ordem específica. A primeira pipa lança um círculo (O), a segunda um quadrado (□), a terceira um triângulo (△) e a quarta uma estrela (☆). Essa sequência se repete continuamente para lançar todas as pipas.\n",
+    "pergunta": "Qual símbolo deve ser lançado pela quinta pipa?",
+    "alternativas": {
+      "A": "O",
+      "B": "□",
+      "C": "△",
+      "D": "☆",
+      "E": "()"
+    },
+    "gabarito": "A",
+    "justificativa": "A sequência de símbolos é: O, □, △, ☆. Essa sequência se repete. Portanto, a quinta pipa lança o primeiro símbolo, que é O.",
+    "modelo": "google/gemma-3-4b",
+    "versao_prompt": "agosto-2025-v1"
+  },
+  {
+    "id": "9d2246936450",
+    "nivel_bloom": "compreender",
+    "objetivos_educacionais": {
+      "conceito": "Ordenação e classificação",
+      "qualidade_central": "Pensamento algorítmico",
+      "habilidade_central": "interpretar corretamente a posição de cada elemento segundo um critério dado",
+      "nivel_bloom": "compreender",
+      "contexto": "um zoológico organizando o horário de alimentação"
+    },
+    "contexto": "O zoológico está organizando os horários de alimentação dos seus animais. Os animais foram agrupados em três categorias: Mamíferos, Aves e Peixes. A alimentação deve seguir a seguinte ordem: Primeiro, os Mamíferos são alimentados; depois, as Aves; e finalmente, os Peixes. O leão come às 9h00, o papagaio come às 10h30, e o peixe come às 12h00.",
+    "pergunta": "Qual das seguintes afirmações descreve corretamente o horário de alimentação dos animais?",
+    "alternativas": {
+      "A": "Leão (9h00), Papagaio (10h30), Peixe (12h00)",
+      "B": "Papagaio (10h30), Leão (9h00), Peixe (12h00)",
+      "C": "Leão (9h00), Peixe (12h00), Papagaio (10h30)",
+      "D": "Papagaio (10h30), Peixe (12h00), Leão (9h00)",
+      "E": "Peixe (12h00), Leão (9h00), Papagaio (10h30)"
+    },
+    "gabarito": "A",
+    "justificativa": "A questão define a ordem de alimentação: Mamíferos primeiro, Aves depois e Peixes por último. O leão é um mamífero, o papagaio é uma ave e o peixe é um peixe. Portanto, a sequência correta é Leão (9h00), Papagaio (10h30) e Peixe (12h00).",
+    "modelo": "google/gemma-3-4b",
+    "versao_prompt": "agosto-2025-v1"
+  },
+  {
+    "id": "a4b354cf310c",
+    "nivel_bloom": "compreender",
+    "objetivos_educacionais": {
+      "conceito": "Contagem e combinatória",
+      "qualidade_central": "Pensamento computacional",
+      "habilidade_central": "interpretar corretamente a enumeração sistemática de casos, sem repetir nem omitir",
+      "nivel_bloom": "compreender",
+      "contexto": "uma trilha de escoteiros com placas de sinalização"
+    },
+    "contexto": "Uma tropa de escoteiros está explorando uma trilha com três bifurcações marcadas por placas. A primeira placa indica que eles devem escolher entre seguir para a esquerda ou para a direita. Após essa escolha, a segunda placa oferece duas opções: subir uma ladeira ou descer um morro. Finalmente, na última placa, eles podem virar à esquerda ou à direita. Quantas diferentes rotas os escoteiros podem percorrer?",
+    "pergunta": "Qual o número total de rotas diferentes que os escoteiros podem seguir?",
+    "alternativas": {
+      "A": "3",
+      "B": "6",
+      "C": "8",
+      "D": "9",
+      "E": "12"
+    },
+    "gabarito": "C",
+    "justificativa": "O problema é uma questão de combinação. Em cada bifurcação, o escoteiro tem duas opções. Portanto, o número total de rotas é 2 * 2 * 2 = 8. Essa é a aplicação direta do princípio fundamental da contagem.",
+    "modelo": "google/gemma-3-4b",
+    "versao_prompt": "agosto-2025-v1"
+  },
+  {
+    "id": "cb2f0d40f947",
+    "nivel_bloom": "compreender",
+    "objetivos_educacionais": {
+      "conceito": "Restrições simultâneas",
+      "qualidade_central": "Abstração e modelagem do problema",
+      "habilidade_central": "interpretar corretamente qual restrição torna determinada configuração inviável",
+      "nivel_bloom": "compreender",
+      "contexto": "um zoológico organizando o horário de alimentação"
+    },
+    "contexto": "O Zoológico Municipal precisa organizar os horários de alimentação dos seus animais. Cada animal tem um horário de alimentação fixo, mas existem algumas restrições: • Leões e Tigres não podem ser alimentados ao mesmo tempo. • Ursos e Macacos não podem ser alimentados ao mesmo tempo. • O Hipopótamo só pode ser alimentado após as 14h.",
+    "pergunta": "Se o Leão é alimentado às 9h, qual das seguintes alternativas descreve uma restrição que impede a alimentação do Tigre?",
+    "alternativas": {
+      "A": "O Tigre não pode ser alimentado antes das 10h.",
+      "B": "O Tigre só pode ser alimentado após as 12h.",
+      "C": "O Tigre não pode ser alimentado às 9h.",
+      "D": "O Tigre não pode ser alimentado ao mesmo tempo que o Leão.",
+      "E": "O Tigre só pode ser alimentado antes do Leão."
+    },
+    "gabarito": "D",
+    "justificativa": "A restrição principal é: ‘Leões e Tigres não podem ser alimentados ao mesmo tempo’. A alternativa D expressa essa restrição diretamente, indicando que a alimentação do Tigre simultânea com a do Leão é proibida. As outras alternativas representam outros aspectos ou horários, mas não capturam a restrição central do problema.",
+    "modelo": "google/gemma-3-4b",
+    "versao_prompt": "agosto-2025-v1"
+  }
+]
