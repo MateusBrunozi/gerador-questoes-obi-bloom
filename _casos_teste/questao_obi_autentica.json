@@ -1,0 +1,30 @@
+{
+  "_nota": "CASO DE TESTE — questão SABIDAMENTE BOA. É uma questão real da OBI (modalidade Iniciação, 2005, fase 1, questão 2 dos níveis 1 e 2), com o contexto, a pergunta, as alternativas e o gabarito no texto original da prova. A justificativa, o campo question_design_thought e os objetivos foram escritos para o teste, já que a OBI não publica justificativas. Serve de CONTROLE: se o Critic der nota alta tanto para esta quanto para a questão dos bolos, ele não está discriminando qualidade e o protocolo de avaliação não se sustenta. O Critic não vê os exemplos few-shot (usa prompt próprio), então não há vazamento.",
+  "_esperado": {
+    "resolucao_resposta": "E",
+    "confere_com_gabarito": true,
+    "criterio_correcao": 1,
+    "solucionavel": true
+  },
+  "objetivos": {
+    "conceito": "Restrições simultâneas",
+    "qualidade_central": "Análise sistemática de casos",
+    "habilidade_central": "decompor um conjunto de restrições e determinar todas as combinações compatíveis com um elemento fixo",
+    "nivel_bloom": "analisar",
+    "contexto": "a distribuição dos funcionários de uma empresa entre três projetos"
+  },
+  "questao": {
+    "question_design_thought": "A questão avalia 'Analisar' porque exige decompor o problema em restrições individuais (sênior, inglês, posição de Denise) e analisar como elas se combinam para determinar todos os funcionários possíveis para trabalhar com Clara.",
+    "contexto": "O engenheiro-chefe de uma empresa de desenvolvimento de software está atribuindo funcionários a cada um dos três novos projetos, identificados como Projeto 1, Projeto 2 e Projeto 3. Exatamente dois dos funcionários seguintes devem ser atribuídos a cada um dos projetos: Alice, Bia, Clara, Denise, Eduardo e Felipe. Cada funcionário deve trabalhar em um único projeto. Alice, Bia e Clara são engenheiras sênior; os demais são engenheiros júnior. Alice, Denise e Eduardo falam inglês, os demais não falam inglês. O engenheiro-chefe deve atribuir os funcionários aos projetos de acordo com os seguintes requisitos: • pelo menos uma engenheira sênior deve trabalhar em cada projeto; • pelo menos um funcionário que fale inglês deve trabalhar em cada projeto; • Denise somente pode trabalhar no Projeto 1 ou no Projeto 2.",
+    "pergunta": "Qual das seguintes é uma lista completa e correta dos funcionários que o engenheiro-chefe pode escolher para trabalhar no mesmo projeto que Clara?",
+    "alternativas": {
+      "A": "Bia",
+      "B": "Denise",
+      "C": "Eduardo",
+      "D": "Bia e Felipe",
+      "E": "Denise e Eduardo"
+    },
+    "gabarito": "E",
+    "justificativa_tecnica": "Clara é sênior mas não fala inglês → precisa de alguém que fale inglês no mesmo projeto. Falantes de inglês: Alice, Denise, Eduardo.\n\n- Alice: outra sênior → sobraria um projeto sem sênior. Problemático.\n- Denise: júnior + inglês ✓ (se não for Projeto 3, válido).\n- Eduardo: júnior + inglês ✓.\n- Bia: sênior, não fala inglês → projeto sem inglês.\n- Felipe: júnior, não fala inglês → projeto sem inglês.\n\nLista completa: Denise e Eduardo. Resposta: E."
+  }
+}

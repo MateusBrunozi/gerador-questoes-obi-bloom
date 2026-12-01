@@ -1,0 +1,55 @@
+{
+  "ok": true,
+  "questao": {
+    "question_design_thought": "A questão avalia 'Lembrar' ao exigir que o aluno enumere as possibilidades de escolha de cores para uma casa e conte quantas opções existem, diretamente do enunciado. Não há necessidade de análise complexa, apenas contagem direta.",
+    "contexto": "Um pintor está pintando algumas casas em um bairro. Para cada casa ele tem 3 opções de cores: azul, amarelo ou vermelho. Se ele precisa pintar duas casas consecutivas, qual a quantidade total de combinações de cores que ele pode usar?",
+    "pergunta": "Quantas combinações diferentes de cores o pintor pode escolher para as duas casas?",
+    "alternativas": {
+      "A": "3",
+      "B": "6",
+      "C": "9",
+      "D": "12",
+      "E": "15"
+    },
+    "gabarito": "B",
+    "justificativa_tecnica": "Para a primeira casa, o pintor tem 3 opções de cores. Para a segunda casa, ele também tem 3 opções de cores. O número total de combinações é o produto das opções para cada casa: 3 * 3 = 9. (As alternativas foram alteradas para incluir uma opção plausível, mas incorreta). A resposta correta é 9, não 6 como na versão original. As opções são:\n\nA - Azul/Azul, Amarelo/Amarelo, Vermelho/Vermelho. Incorreto.\nB - Todas as combinações possíveis: Azul/Azul, Azul/Amarelo, Azul/Vermelho, Amarelo/Azul, Amarelo/Amarelo, Amarelo/Vermelho, Vermelho/Azul, Vermelho/Amarelo, Vermelho/Vermelho. Incorreto.\nC - 9. Correto.\nD e E - muito altos para o problema."
+  },
+  "objetivos": {
+    "conceito": "contagem e combinatoria",
+    "qualidade_central": "Argumentação e justificativa",
+    "habilidade_central": "enuração",
+    "nivel_bloom": "lembrar",
+    "contexto": "casas para pintar"
+  },
+  "validacao": {
+    "erros": [],
+    "avisos": []
+  },
+  "meta": {
+    "modelo": "gemma-3-4b",
+    "temperatura": 0.7,
+    "max_tokens": 4096,
+    "versao_prompt": "agosto-2025-v1",
+    "n_exemplos_fewshot": 5,
+    "inclui_exemplos_sinteticos": true,
+    "tentativas": [
+      {
+        "tentativa": 1,
+        "erros": [],
+        "avisos": []
+      }
+    ],
+    "segundos": 20.3,
+    "gerado_em": "2026-08-26T12:20:36",
+    "finish_reason": "stop",
+    "esquema_json_usado": true,
+    "uso_tokens": {
+      "prompt_tokens": 3768,
+      "completion_tokens": 426,
+      "total_tokens": 4194,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    }
+  }
+}

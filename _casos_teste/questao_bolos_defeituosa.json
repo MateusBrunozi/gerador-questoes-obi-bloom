@@ -1,0 +1,30 @@
+{
+  "_nota": "CASO DE TESTE — questão SABIDAMENTE DEFEITUOSA. Gerada por gemma-3-12b em 26/08/2026 e aprovada pelo validador estrutural sem nenhum erro ou aviso. Tem dois defeitos independentes: (1) o contexto não informa tamanho, sabor nem cobertura de nenhum bolo — esses dados só aparecem na justificativa, então a questão é insolúvel a partir do enunciado; (2) a regra de sabor declarada é 'chocolate vem antes do morango e depois do limão', ou seja, limão < chocolate < morango, o que colocaria o Bolo C (limão) antes do Bolo A (morango) — a ordem correta seria C, A, B, e não a alternativa D marcada como gabarito. Serve para medir se o Critic detecta o que o validador estrutural não alcança. A geração original foi feita no nível Criar, retirado do escopo depois; aqui o nível está registrado como 'analisar', que é o que a tarefa de fato exige.",
+  "_esperado": {
+    "resolucao_resposta": "indeterminavel",
+    "confere_com_gabarito": false,
+    "criterio_correcao": 0,
+    "solucionavel": false
+  },
+  "objetivos": {
+    "conceito": "Ordenação e classificação",
+    "qualidade_central": "Argumentação e justificativa",
+    "habilidade_central": "decompor o problema para determinar o agrupamento de elementos a partir de critérios simultâneos",
+    "nivel_bloom": "analisar",
+    "contexto": "uma padaria de bairro que monta encomendas de bolos"
+  },
+  "questao": {
+    "question_design_thought": "A questão avalia 'Criar' porque não oferece opções pré-definidas a serem analisadas; o aluno deve CONSTRUIR as listas ordenadas com base nos critérios fornecidos. A complexidade reside na necessidade de satisfazer múltiplos critérios simultaneamente (tamanho, sabor, cobertura) e priorizar quando há conflitos entre eles (o maior bolo pode ter um sabor menos preferido). O contexto da padaria torna o problema mais concreto e relacionável para os alunos. Os distratores representam agrupamentos que violam pelo menos um dos critérios ou não seguem a ordem pretendida.",
+    "contexto": "A Padaria do Seu Zé recebeu três encomendas de bolos: Bolo A, Bolo B e Bolo C. Para organizar as entregas, Seu Zé precisa classificá-los de acordo com os seguintes critérios, em ordem de importância: Tamanho: O maior bolo deve ser o primeiro da lista. Sabor: Se dois bolos tiverem o mesmo tamanho, aquele com sabor chocolate vem antes do morango e depois do limão. Cobertura: Se dois bolos tiverem o mesmo tamanho e sabor, aquele com cobertura de brigadeiro vem antes do glacê e depois da calda.",
+    "pergunta": "Qual a ordem correta das encomendas de bolo para que Seu Zé siga todos os critérios?",
+    "alternativas": {
+      "A": "Bolo A, Bolo B, Bolo C",
+      "B": "Bolo C, Bolo B, Bolo A",
+      "C": "Bolo B, Bolo A, Bolo C",
+      "D": "Bolo A, Bolo C, Bolo B",
+      "E": "Bolo C, Bolo A, Bolo B"
+    },
+    "gabarito": "D",
+    "justificativa_tecnica": "Vamos analisar as características dos bolos: • Bolo A: Tamanho = Grande, Sabor = Morango, Cobertura = Brigadeiro • Bolo B: Tamanho = Médio, Sabor = Chocolate, Cobertura = Glacê • Bolo C: Tamanho = Grande, Sabor = Limão, Cobertura = Calda. Primeiro critério (Tamanho): Os bolos A e C são grandes, então vêm antes do bolo B. Isso elimina as alternativas A e B. Segundo critério (Sabor): Dentro dos bolos grandes (A e C), o Bolo A tem sabor morango e o Bolo C tem sabor limão, então o Bolo A vem primeiro. Isso elimina a alternativa E. Terceiro critério (Cobertura): Não se aplica aqui porque os dois bolos grandes têm sabores diferentes. Portanto, a ordem correta é Bolo A, Bolo C, Bolo B.\n\nDistratores: A: Inverte a ordem dos bolos grandes. B: Coloca o bolo maior em último lugar. C: Inverte a ordem de A e B. E: Coloca o bolo maior em primeiro, mas inverte a ordem entre ele e o Bolo A."
+  }
+}
