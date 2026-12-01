@@ -13,7 +13,7 @@ Este repositório contém:
 - os scripts de análise;
 - o **banco de questões** aprovadas na auditoria.
 
-O conjunto de dados das questões originais da OBI, classificadas por nível de Bloom, está em um repositório separado: <https://github.com/MateusBrunozi/obi-iniciacao-questoes>.
+O conjunto de dados das questões da OBI, classificadas por nível de Bloom, está em um repositório separado: <https://github.com/MateusBrunozi/obi-iniciacao-questoes>.
 
 ## Estrutura
 
@@ -31,6 +31,7 @@ O conjunto de dados das questões originais da OBI, classificadas por nível de 
 | `rodar_critic_coleta.py` | Aplica o Critic em lote às questões da coleta |
 | `analisar_coleta.py` | Análises estatísticas e exportação do banco público |
 | `teste_offline.py` | Bateria de testes que não precisa do LM Studio |
+| `_casos_teste/` | Questões de controle usadas nos testes e no Critic |
 | `questoes_geradas/questao_lembrar_20261110-193751.json` | Questão-âncora, a mesma questão do nível Lembrar avaliada por todos os participantes |
 | `servidor/` | Aplicação web (Streamlit) |
 | `banco_questoes/` | As 19 questões aprovadas na auditoria, em JSON, com README próprio |
@@ -86,7 +87,7 @@ A pasta `banco_questoes/` reúne as 19 questões aprovadas na auditoria manual d
 
 - **Código:** licença MIT (arquivo `LICENSE`).
 - **Banco de questões** (`banco_questoes/`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-- Os exemplos few-shot em `exemplos_fewshot.json` têm como base questões da Olimpíada Brasileira de Informática, promovida pela Sociedade Brasileira de Computação. Os direitos sobre o texto dessas questões continuam sendo da OBI e da SBC.
+- Os exemplos few-shot em `exemplos_fewshot.json` são questões da Olimpíada Brasileira de Informática, promovida pela Sociedade Brasileira de Computação. Os direitos sobre o texto dessas questões continuam sendo da OBI e da SBC.
 
 ## Como citar
 
