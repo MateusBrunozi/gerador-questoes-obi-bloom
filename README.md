@@ -81,7 +81,7 @@ Os dados dos participantes **não estão neste repositório**. Isso inclui as se
 
 ## Banco de questões
 
-A pasta `banco_questoes/` reúne as 19 questões aprovadas na auditoria manual do autor. Em cada uma, o gabarito foi conferido resolvendo a questão, e foram verificados a ausência de dados faltantes, de mais de uma alternativa correta, de regras contraditórias e de erro na justificativa. As questões são inéditas e se destinam a treino. Mesmo aprovadas, recomenda-se revisá-las antes do uso com estudantes.
+A pasta `banco_questoes/` reúne as 19 questões aprovadas na auditoria manual do autor. Em cada uma, o gabarito foi conferido resolvendo a questão, e foram verificados a ausência de dados faltantes, de mais de uma alternativa correta, de regras contraditórias e de erro na justificativa. As questões são inéditas e se destinam a treino. Mesmo aprovadas, as questões podem conter falhas e recomenda-se revisá-las antes do uso com estudantes.
 
 ## Licenças
 
