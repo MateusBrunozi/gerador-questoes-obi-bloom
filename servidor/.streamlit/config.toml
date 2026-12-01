@@ -1,0 +1,24 @@
+# Configuração do Streamlit para este app.
+#
+# As duas opções de CORS/XSRF existem por causa do túnel: quando a página é
+# servida por um domínio (algo.ngrok-free.app) e o Streamlit acha que está em
+# localhost, a verificação de origem derruba o websocket e a página fica
+# eternamente "Connecting..." — os widgets aparecem mas nada responde.
+#
+# Isso só é seguro porque o app não guarda dados de ninguém e o acesso é
+# controlado pela URL do túnel (e pela senha, se GERADOR_SENHA estiver definida).
+# Não use esta configuração para servir algo com dados sensíveis.
+
+[server]
+port = 8501
+headless = true
+enableCORS = false
+enableXsrfProtection = false
+# O modelo local demora; não derrube a sessão enquanto a geração roda.
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
